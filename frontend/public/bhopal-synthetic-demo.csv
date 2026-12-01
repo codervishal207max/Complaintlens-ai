@@ -1,0 +1,226 @@
+﻿complaint_id,description,language,department,category,state,district,ward,complaint_date,status,resolution_date,resolution_action,reopen_count,is_synthetic
+BPL-SYN-0001,Bairagarh में नल में पानी की सप्लाई बंद है,Hindi,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-05-29,Resolved,2026-05-31,Tanker supplied temporarily,0,true
+BPL-SYN-0002,"Overflowing dustbins near MP Nagar Zone 2, collection missed again",English,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-05-29,Resolved,2026-06-08,Special pickup done,0,true
+BPL-SYN-0003,Kolar Road में सीवर ओवरफ्लो हो रहा है,Hindi,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-05-30,Resolved,2026-06-09,Drain line upgraded,0,true
+BPL-SYN-0004,"Drainage choked near Kolar Road, dirty water on road",English,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-05-31,Resolved,2026-06-11,Drain line upgraded,0,true
+BPL-SYN-0005,"Sewer overflow ho raha hai Kolar Road me, safai ke baad bhi",Hinglish,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-06-01,Resolved,2026-06-09,Drain line upgraded,0,true
+BPL-SYN-0006,"Pipeline leakage in Ashoka Garden, water wasted and no proper supply",English,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-06-02,Resolved,2026-06-12,Pipeline section replaced,0,true
+BPL-SYN-0007,"Sewer overflow ho raha hai Kolar Road me, safai ke baad bhi",Hinglish,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-06-02,Resolved,2026-06-10,Drain cleaned manually,0,true
+BPL-SYN-0008,"Shahpura में सड़क टूटी हुई है, गड्ढे भरे नहीं गए",Hindi,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-06-02,Resolved,2026-06-10,Road relaid,0,true
+BPL-SYN-0009,Streetlights keep going off at night in Arera Colony,English,Municipal Electrical Wing,streetlight,Madhya Pradesh,Bhopal,Arera Colony,2026-06-04,Resolved,2026-06-18,Wiring and controller replaced,0,true
+BPL-SYN-0010,"Transformer trip ho raha hai Govindpura me, bijli nahi hai",Hinglish,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-06-05,Resolved,2026-06-09,Transformer upgraded,0,true
+BPL-SYN-0011,"Arera Colony me street light band hai, raat ko andhera rehta hai",Hinglish,Municipal Electrical Wing,streetlight,Madhya Pradesh,Bhopal,Arera Colony,2026-06-06,Open,,,0,true
+BPL-SYN-0012,"Frequent power cuts in Govindpura, voltage fluctuation damages appliances",English,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-06-07,Resolved,2026-06-17,Fuse replaced,0,true
+BPL-SYN-0013,"Govindpura me bijli baar baar jaati hai, voltage fluctuation hai",Hinglish,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-06-08,Open,,,0,true
+BPL-SYN-0014,"Shahpura में सड़क पर बड़े गड्ढे हैं, दोपहिया वाहनों के लिए खतरनाक",Hindi,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-06-08,Resolved,2026-06-14,Road relaid,0,true
+BPL-SYN-0015,आय प्रमाण पत्र अभी तक जारी नहीं हुआ,Hindi,Revenue & Certificates,document_delay,Madhya Pradesh,Bhopal,TT Nagar,2026-06-08,Resolved,2026-06-16,Application forwarded,0,true
+BPL-SYN-0016,Bairagarh में तीन दिन से पानी नहीं आ रहा,Hindi,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-06-10,Resolved,2026-06-20,Tanker supplied temporarily,0,true
+BPL-SYN-0017,"Kolar Road में नाली जाम है, गंदा पानी सड़क पर बह रहा है",Hindi,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-06-10,Resolved,2026-06-24,Drain line upgraded,0,true
+BPL-SYN-0018,"Transformer trip ho raha hai Govindpura me, bijli nahi hai",Hinglish,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-06-11,Resolved,2026-06-19,Fuse replaced,0,true
+BPL-SYN-0019,"Kolar Road में नाली जाम है, गंदा पानी सड़क पर बह रहा है",Hindi,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-06-13,Reopened,2026-06-21,Drain cleaned manually,1,true
+BPL-SYN-0020,"Sadak tuti hui hai Shahpura me, gadde dobara ban gaye",Hinglish,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-06-16,Resolved,2026-06-23,Road relaid,0,true
+BPL-SYN-0021,"Shahpura में सड़क टूटी हुई है, गड्ढे भरे नहीं गए",Hindi,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-06-16,Resolved,2026-06-28,Pothole patched,0,true
+BPL-SYN-0022,"Overflowing dustbins near MP Nagar Zone 2, collection missed again",English,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-06-20,Resolved,2026-06-26,Special pickup done,0,true
+BPL-SYN-0023,"Sadak tuti hui hai Shahpura me, gadde dobara ban gaye",Hinglish,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-06-24,Open,,,0,true
+BPL-SYN-0024,Road damaged with potholes near Shahpura after rain,English,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-06-26,Resolved,2026-07-05,Road relaid,0,true
+BPL-SYN-0025,"Large potholes on the road in Shahpura, dangerous for two-wheelers",English,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-06-26,Open,,,0,true
+BPL-SYN-0026,"Ashoka Garden में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-06-27,Reopened,2026-07-01,Tanker supplied temporarily,1,true
+BPL-SYN-0027,Sewer line overflow in Kolar Road again after cleaning,English,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-06-28,Reopened,2026-07-06,Drain cleaned manually,1,true
+BPL-SYN-0028,"Overflowing dustbins near MP Nagar Zone 2, collection missed again",English,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-06-28,Open,,,0,true
+BPL-SYN-0029,"Overflowing dustbins near MP Nagar Zone 2, collection missed again",English,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-06-28,Open,,,0,true
+BPL-SYN-0030,"Ashoka Garden me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-07-01,Open,,,0,true
+BPL-SYN-0031,"Kolar Road me nali jam hai, ganda paani road par aa raha hai",Hinglish,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-07-01,Resolved,2026-07-03,Drain cleaned manually,0,true
+BPL-SYN-0032,"Sadak tuti hui hai Shahpura me, gadde dobara ban gaye",Hinglish,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-07-01,Open,,,0,true
+BPL-SYN-0033,"Water pipe leaking on the main road near Ashoka Garden, supply is very weak",English,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-07-02,Resolved,2026-07-06,Pipeline section replaced,0,true
+BPL-SYN-0034,Bairagarh में तीन दिन से पानी नहीं आ रहा,Hindi,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-07-02,Reopened,2026-07-09,Tanker supplied temporarily,2,true
+BPL-SYN-0035,Certificate application pending for over 30 days in TT Nagar,English,Revenue & Certificates,document_delay,Madhya Pradesh,Bhopal,TT Nagar,2026-07-02,Open,,,0,true
+BPL-SYN-0036,No water supply in my area Bairagarh since three days,English,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-07-03,Resolved,2026-07-12,Tanker supplied temporarily,0,true
+BPL-SYN-0037,"Certificate ka application 30 din se pending hai, update nahi mila",Hinglish,Revenue & Certificates,document_delay,Madhya Pradesh,Bhopal,TT Nagar,2026-07-03,Resolved,2026-07-07,Application forwarded,0,true
+BPL-SYN-0038,Certificate application pending for over 30 days in TT Nagar,English,Revenue & Certificates,document_delay,Madhya Pradesh,Bhopal,TT Nagar,2026-07-04,Resolved,2026-07-15,Application forwarded,0,true
+BPL-SYN-0039,"Ashoka Garden में पाइप फटा हुआ है, लीकेज से पानी बर्बाद हो रहा है",Hindi,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-07-05,Resolved,2026-07-19,Tanker supplied temporarily,0,true
+BPL-SYN-0040,"Sadak tuti hui hai Shahpura me, gadde dobara ban gaye",Hinglish,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-07-05,Resolved,2026-07-15,Pothole patched,0,true
+BPL-SYN-0041,"Document verification delayed, no update on my application",English,Revenue & Certificates,document_delay,Madhya Pradesh,Bhopal,TT Nagar,2026-07-06,Reopened,2026-07-09,Application forwarded,1,true
+BPL-SYN-0042,Pipe leakage ki wajah se Ashoka Garden me paani nahi aa raha,Hinglish,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-07-07,Reopened,2026-07-21,Tanker supplied temporarily,2,true
+BPL-SYN-0043,No water supply in my area Bairagarh since three days,English,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-07-07,Resolved,2026-07-11,Tanker supplied temporarily,0,true
+BPL-SYN-0044,"Bairagarh me paani ki supply band hai, timing bhi fix nahi",Hinglish,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-07-08,Reopened,2026-07-10,Tanker supplied temporarily,2,true
+BPL-SYN-0045,Street light baar baar band ho jaati hai Arera Colony me,Hinglish,Municipal Electrical Wing,streetlight,Madhya Pradesh,Bhopal,Arera Colony,2026-07-11,Reopened,2026-07-20,Bulb replaced,1,true
+BPL-SYN-0046,"MP Nagar Zone 2 में कचरा गाड़ी नहीं आती, कचरा जमा है",Hindi,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-07-12,Resolved,2026-07-20,Special pickup done,0,true
+BPL-SYN-0047,"Streetlight not working in Arera Colony, area is dark at night",English,Municipal Electrical Wing,streetlight,Madhya Pradesh,Bhopal,Arera Colony,2026-07-14,Open,,,0,true
+BPL-SYN-0048,Kuda kai din se nahi uthaya gaya MP Nagar Zone 2 me,Hinglish,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-07-14,Reopened,2026-07-16,Special pickup done,1,true
+BPL-SYN-0049,Pipe leakage ki wajah se Ashoka Garden me paani nahi aa raha,Hinglish,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-07-15,Resolved,2026-07-21,Pipeline section replaced,0,true
+BPL-SYN-0050,"Street light off for a week near Arera Colony, bulb or fuse issue",English,Municipal Electrical Wing,streetlight,Madhya Pradesh,Bhopal,Arera Colony,2026-07-16,Resolved,2026-07-21,Bulb replaced,0,true
+BPL-SYN-0051,"Kolar Road में नाली जाम है, गंदा पानी सड़क पर बह रहा है",Hindi,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-07-17,Open,,,0,true
+BPL-SYN-0052,MP Nagar Zone 2 में कई दिनों से कचरा नहीं उठाया गया,Hindi,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-07-17,Resolved,2026-07-26,Special pickup done,0,true
+BPL-SYN-0053,Paani nahi aa raha Bairagarh me teen din se,Hinglish,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-07-21,Resolved,2026-07-28,Pipeline section replaced,0,true
+BPL-SYN-0054,"MP Nagar Zone 2 में कचरा गाड़ी नहीं आती, कचरा जमा है",Hindi,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-07-24,Resolved,2026-08-04,Special pickup done,0,true
+BPL-SYN-0055,Kuda kai din se nahi uthaya gaya MP Nagar Zone 2 me,Hinglish,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-07-24,Resolved,2026-08-06,Route and schedule revised,0,true
+BPL-SYN-0056,No electricity in Govindpura for hours daily,English,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-07-25,Resolved,2026-08-03,Fuse replaced,0,true
+BPL-SYN-0057,MP Nagar Zone 2 में कई दिनों से कचरा नहीं उठाया गया,Hindi,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-07-25,Resolved,2026-07-29,Special pickup done,0,true
+BPL-SYN-0058,"Document verification delayed, no update on my application",English,Revenue & Certificates,document_delay,Madhya Pradesh,Bhopal,TT Nagar,2026-07-25,Open,,,0,true
+BPL-SYN-0059,"Certificate ka application 30 din se pending hai, update nahi mila",Hinglish,Revenue & Certificates,document_delay,Madhya Pradesh,Bhopal,TT Nagar,2026-07-26,Resolved,2026-08-01,Process backlog cleared,0,true
+BPL-SYN-0060,"Street light off for a week near Arera Colony, bulb or fuse issue",English,Municipal Electrical Wing,streetlight,Madhya Pradesh,Bhopal,Arera Colony,2026-07-27,Resolved,2026-08-08,Bulb replaced,0,true
+BPL-SYN-0061,No water supply in my area Bairagarh since three days,English,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-07-28,Resolved,2026-08-01,Pipeline section replaced,0,true
+BPL-SYN-0062,"Ashoka Garden में पाइप फटा हुआ है, लीकेज से पानी बर्बाद हो रहा है",Hindi,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-07-29,Resolved,2026-08-05,Tanker supplied temporarily,0,true
+BPL-SYN-0063,"Drain blocked in Kolar Road, sewage overflowing on the street",English,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-08-01,Open,,,0,true
+BPL-SYN-0064,"Sewer overflow ho raha hai Kolar Road me, safai ke baad bhi",Hinglish,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-08-02,Resolved,2026-08-04,Drain cleaned manually,0,true
+BPL-SYN-0065,"Govindpura में बार-बार बिजली कट रही है, वोल्टेज कम-ज्यादा होता है",Hindi,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-08-03,Resolved,2026-08-06,Fuse replaced,0,true
+BPL-SYN-0066,"Arera Colony me street light band hai, raat ko andhera rehta hai",Hinglish,Municipal Electrical Wing,streetlight,Madhya Pradesh,Bhopal,Arera Colony,2026-08-04,Resolved,2026-08-14,Wiring and controller replaced,0,true
+BPL-SYN-0067,"Ashoka Garden में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-08-04,Resolved,2026-08-12,Tanker supplied temporarily,0,true
+BPL-SYN-0068,Kuda kai din se nahi uthaya gaya MP Nagar Zone 2 me,Hinglish,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-08-04,Open,,,0,true
+BPL-SYN-0069,"Shahpura में सड़क टूटी हुई है, गड्ढे भरे नहीं गए",Hindi,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-08-04,Resolved,2026-08-13,Pothole patched,0,true
+BPL-SYN-0070,"Drain blocked in Kolar Road, sewage overflowing on the street",English,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-08-07,Open,,,0,true
+BPL-SYN-0071,Bairagarh में तीन दिन से पानी नहीं आ रहा,Hindi,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-08-08,Resolved,2026-08-21,Tanker supplied temporarily,0,true
+BPL-SYN-0072,"Shahpura में सड़क पर बड़े गड्ढे हैं, दोपहिया वाहनों के लिए खतरनाक",Hindi,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-08-08,Resolved,2026-08-11,Road relaid,0,true
+BPL-SYN-0073,"Transformer trip ho raha hai Govindpura me, bijli nahi hai",Hinglish,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-08-09,Resolved,2026-08-14,Fuse replaced,0,true
+BPL-SYN-0074,"MP Nagar Zone 2 में कचरा गाड़ी नहीं आती, कचरा जमा है",Hindi,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-08-10,Reopened,2026-08-21,Special pickup done,1,true
+BPL-SYN-0075,Bairagarh में तीन दिन से पानी नहीं आ रहा,Hindi,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-08-13,Resolved,2026-08-27,Tanker supplied temporarily,0,true
+BPL-SYN-0076,"Overflowing dustbins near MP Nagar Zone 2, collection missed again",English,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-08-13,Reopened,2026-08-23,Special pickup done,1,true
+BPL-SYN-0077,Road damaged with potholes near Shahpura after rain,English,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-08-14,Resolved,2026-08-28,Road relaid,0,true
+BPL-SYN-0078,"Garbage van does not come to MP Nagar Zone 2, waste piling up",English,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-08-15,Open,,,0,true
+BPL-SYN-0079,Sewer line overflow in Kolar Road again after cleaning,English,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-08-17,Open,,,0,true
+BPL-SYN-0080,No water supply in my area Bairagarh since three days,English,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-08-21,Resolved,2026-09-04,Pipeline section replaced,0,true
+BPL-SYN-0081,"Certificate ka application 30 din se pending hai, update nahi mila",Hinglish,Revenue & Certificates,document_delay,Madhya Pradesh,Bhopal,TT Nagar,2026-08-23,Open,,,0,true
+BPL-SYN-0082,"Govindpura me bijli baar baar jaati hai, voltage fluctuation hai",Hinglish,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-08-26,Open,,,0,true
+BPL-SYN-0083,"Broken road in Shahpura, repair patch came off again",English,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-08-26,Resolved,2026-09-03,Road relaid,0,true
+BPL-SYN-0084,"Arera Colony में बल्ब फ्यूज है, लाइट नहीं जल रही",Hindi,Municipal Electrical Wing,streetlight,Madhya Pradesh,Bhopal,Arera Colony,2026-09-02,Open,,,0,true
+BPL-SYN-0085,"Transformer trip ho raha hai Govindpura me, bijli nahi hai",Hinglish,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-09-02,Resolved,2026-09-08,Fuse replaced,0,true
+BPL-SYN-0086,Certificate application pending for over 30 days in TT Nagar,English,Revenue & Certificates,document_delay,Madhya Pradesh,Bhopal,TT Nagar,2026-09-03,Open,,,0,true
+BPL-SYN-0087,Bairagarh में तीन दिन से पानी नहीं आ रहा,Hindi,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-09-07,Resolved,2026-09-17,Tanker supplied temporarily,0,true
+BPL-SYN-0088,Paani nahi aa raha Bairagarh me teen din se,Hinglish,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-09-10,Open,,,0,true
+BPL-SYN-0089,"Broken road in Shahpura, repair patch came off again",English,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-09-12,Reopened,2026-09-25,Pothole patched,1,true
+BPL-SYN-0090,"Arera Colony में बल्ब फ्यूज है, लाइट नहीं जल रही",Hindi,Municipal Electrical Wing,streetlight,Madhya Pradesh,Bhopal,Arera Colony,2026-09-13,Resolved,2026-09-20,Wiring and controller replaced,0,true
+BPL-SYN-0091,"Bairagarh me paani ki supply band hai, timing bhi fix nahi",Hinglish,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-09-15,Resolved,2026-09-23,Pipeline section replaced,0,true
+BPL-SYN-0092,"Bairagarh me paani ki supply band hai, timing bhi fix nahi",Hinglish,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-09-16,Resolved,2026-09-19,Tanker supplied temporarily,0,true
+BPL-SYN-0093,"Frequent power cuts in Govindpura, voltage fluctuation damages appliances",English,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-09-16,Resolved,2026-09-20,Fuse replaced,0,true
+BPL-SYN-0094,"Certificate ka application 30 din se pending hai, update nahi mila",Hinglish,Revenue & Certificates,document_delay,Madhya Pradesh,Bhopal,TT Nagar,2026-09-17,Reopened,2026-09-19,Application forwarded,2,true
+BPL-SYN-0095,"Income certificate not issued yet, application stuck",English,Revenue & Certificates,document_delay,Madhya Pradesh,Bhopal,TT Nagar,2026-09-17,Resolved,2026-09-29,Application forwarded,0,true
+BPL-SYN-0096,Road damaged with potholes near Shahpura after rain,English,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-09-18,Open,,,0,true
+BPL-SYN-0097,Streetlights keep going off at night in Arera Colony,English,Municipal Electrical Wing,streetlight,Madhya Pradesh,Bhopal,Arera Colony,2026-09-20,Open,,,0,true
+BPL-SYN-0098,TT Nagar से जमा प्रमाण पत्र आवेदन 30 दिन से लंबित है,Hindi,Revenue & Certificates,document_delay,Madhya Pradesh,Bhopal,TT Nagar,2026-09-23,Open,,,0,true
+BPL-SYN-0099,"Pipeline leakage in Ashoka Garden, water wasted and no proper supply",English,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-09-29,Open,,,0,true
+BPL-SYN-0100,Garbage not collected in MP Nagar Zone 2 for several days,English,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-09-29,Resolved,2026-10-13,Route and schedule revised,0,true
+BPL-SYN-0101,Streetlights keep going off at night in Arera Colony,English,Municipal Electrical Wing,streetlight,Madhya Pradesh,Bhopal,Arera Colony,2026-09-30,Open,,,0,true
+BPL-SYN-0102,"Shahpura में सड़क पर बड़े गड्ढे हैं, दोपहिया वाहनों के लिए खतरनाक",Hindi,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-10-02,Resolved,2026-10-13,Road relaid,0,true
+BPL-SYN-0103,Pipe leakage ki wajah se Ashoka Garden me paani nahi aa raha,Hinglish,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-10-03,Resolved,2026-10-09,Pipeline section replaced,0,true
+BPL-SYN-0104,"Broken pipe leaking for days in Ashoka Garden, tap water is muddy",English,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-10-06,Resolved,2026-10-18,Tanker supplied temporarily,0,true
+BPL-SYN-0105,Road damaged with potholes near Shahpura after rain,English,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-10-07,Resolved,2026-10-11,Pothole patched,0,true
+BPL-SYN-0106,"Pipeline leakage in Ashoka Garden, water wasted and no proper supply",English,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-10-08,Open,,,0,true
+BPL-SYN-0107,"Shahpura में सड़क पर बड़े गड्ढे हैं, दोपहिया वाहनों के लिए खतरनाक",Hindi,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-10-10,Resolved,2026-10-20,Pothole patched,0,true
+BPL-SYN-0108,"Arera Colony में स्ट्रीट लाइट बंद है, रात में अंधेरा रहता है",Hindi,Municipal Electrical Wing,streetlight,Madhya Pradesh,Bhopal,Arera Colony,2026-10-11,Resolved,2026-10-18,Wiring and controller replaced,0,true
+BPL-SYN-0109,"Govindpura me bijli baar baar jaati hai, voltage fluctuation hai",Hinglish,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-10-13,Resolved,2026-10-27,Fuse replaced,0,true
+BPL-SYN-0110,"Ashoka Garden me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-10-15,Open,,,0,true
+BPL-SYN-0111,"MP Nagar Zone 2 में कचरा गाड़ी नहीं आती, कचरा जमा है",Hindi,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-10-18,Resolved,2026-11-01,Route and schedule revised,0,true
+BPL-SYN-0112,"Ashoka Garden me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-10-19,Resolved,2026-10-24,Tanker supplied temporarily,0,true
+BPL-SYN-0113,"MP Nagar Zone 2 me kachra gadi nahi aa rahi, kachra jama hai",Hinglish,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-10-20,Open,,,0,true
+BPL-SYN-0114,"Water not coming in Bairagarh, supply timing is irregular",English,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-10-22,Resolved,2026-10-25,Tanker supplied temporarily,0,true
+BPL-SYN-0115,"Sewer overflow ho raha hai Kolar Road me, safai ke baad bhi",Hinglish,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-10-23,Reopened,2026-10-29,Drain cleaned manually,1,true
+BPL-SYN-0116,"Large potholes on the road in Shahpura, dangerous for two-wheelers",English,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-10-23,Open,,,0,true
+BPL-SYN-0117,Streetlights keep going off at night in Arera Colony,English,Municipal Electrical Wing,streetlight,Madhya Pradesh,Bhopal,Arera Colony,2026-10-27,Resolved,2026-11-09,Wiring and controller replaced,0,true
+BPL-SYN-0118,"Ashoka Garden में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-10-27,Resolved,2026-11-01,Pipeline section replaced,0,true
+BPL-SYN-0119,"Water pipe leaking on the main road near Ashoka Garden, supply is very weak",English,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-10-27,Resolved,2026-11-06,Tanker supplied temporarily,0,true
+BPL-SYN-0120,Sewer line overflow in Kolar Road again after cleaning,English,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-10-27,Resolved,2026-11-02,Drain cleaned manually,0,true
+BPL-SYN-0121,"Certificate ka application 30 din se pending hai, update nahi mila",Hinglish,Revenue & Certificates,document_delay,Madhya Pradesh,Bhopal,TT Nagar,2026-10-27,Resolved,2026-11-02,Process backlog cleared,0,true
+BPL-SYN-0122,"Water pipe leaking on the main road near Ashoka Garden, supply is very weak",English,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-10-28,Open,,,0,true
+BPL-SYN-0123,Pipe leakage ki wajah se Ashoka Garden me paani nahi aa raha,Hinglish,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-10-28,Reopened,2026-11-09,Tanker supplied temporarily,2,true
+BPL-SYN-0124,"Pipeline leakage in Ashoka Garden, water wasted and no proper supply",English,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-10-28,Resolved,2026-11-03,Tanker supplied temporarily,0,true
+BPL-SYN-0125,"Ashoka Garden में पाइप फटा हुआ है, लीकेज से पानी बर्बाद हो रहा है",Hindi,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-10-28,Open,,,0,true
+BPL-SYN-0126,Kolar Road में सीवर ओवरफ्लो हो रहा है,Hindi,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-10-28,Resolved,2026-10-31,Drain cleaned manually,0,true
+BPL-SYN-0127,"Kolar Road me nali jam hai, ganda paani road par aa raha hai",Hinglish,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-10-28,Open,,,0,true
+BPL-SYN-0128,Road damaged with potholes near Shahpura after rain,English,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-10-28,Resolved,2026-11-09,Pothole patched,0,true
+BPL-SYN-0129,"Certificate ka application 30 din se pending hai, update nahi mila",Hinglish,Revenue & Certificates,document_delay,Madhya Pradesh,Bhopal,TT Nagar,2026-10-28,Reopened,2026-11-02,Application forwarded,1,true
+BPL-SYN-0130,"Arera Colony में बल्ब फ्यूज है, लाइट नहीं जल रही",Hindi,Municipal Electrical Wing,streetlight,Madhya Pradesh,Bhopal,Arera Colony,2026-10-29,Open,,,0,true
+BPL-SYN-0131,Pipe leakage ki wajah se Ashoka Garden me paani nahi aa raha,Hinglish,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-10-29,Resolved,2026-11-12,Pipeline section replaced,0,true
+BPL-SYN-0132,Pipe leakage ki wajah se Ashoka Garden me paani nahi aa raha,Hinglish,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-10-29,Open,,,0,true
+BPL-SYN-0133,"Govindpura में बार-बार बिजली कट रही है, वोल्टेज कम-ज्यादा होता है",Hindi,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-10-29,Resolved,2026-11-02,Fuse replaced,0,true
+BPL-SYN-0134,"MP Nagar Zone 2 me kachra gadi nahi aa rahi, kachra jama hai",Hinglish,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-10-29,Resolved,2026-11-05,Special pickup done,0,true
+BPL-SYN-0135,"Shahpura me road par bade gadde hain, accident ka darr hai",Hinglish,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-10-29,Resolved,2026-11-07,Pothole patched,0,true
+BPL-SYN-0136,Pipe leakage ki wajah se Ashoka Garden me paani nahi aa raha,Hinglish,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-10-30,Open,,,0,true
+BPL-SYN-0137,Govindpura में ट्रांसफार्मर बार बार ट्रिप हो रहा है,Hindi,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-10-30,Resolved,2026-11-01,Fuse replaced,0,true
+BPL-SYN-0138,"Transformer trip ho raha hai Govindpura me, bijli nahi hai",Hinglish,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-10-30,Open,,,0,true
+BPL-SYN-0139,"Kolar Road me nali jam hai, ganda paani road par aa raha hai",Hinglish,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-10-30,Open,,,0,true
+BPL-SYN-0140,"Kolar Road में नाली जाम है, गंदा पानी सड़क पर बह रहा है",Hindi,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-10-30,Resolved,2026-11-07,Drain cleaned manually,0,true
+BPL-SYN-0141,"Kolar Road में नाली जाम है, गंदा पानी सड़क पर बह रहा है",Hindi,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-10-30,Open,,,0,true
+BPL-SYN-0142,"Broken road in Shahpura, repair patch came off again",English,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-10-30,Resolved,2026-11-09,Road relaid,0,true
+BPL-SYN-0143,"Certificate ka application 30 din se pending hai, update nahi mila",Hinglish,Revenue & Certificates,document_delay,Madhya Pradesh,Bhopal,TT Nagar,2026-10-30,Resolved,2026-11-05,Process backlog cleared,0,true
+BPL-SYN-0144,"Arera Colony me street light band hai, raat ko andhera rehta hai",Hinglish,Municipal Electrical Wing,streetlight,Madhya Pradesh,Bhopal,Arera Colony,2026-10-31,Resolved,2026-11-03,Wiring and controller replaced,0,true
+BPL-SYN-0145,Pipe leakage ki wajah se Ashoka Garden me paani nahi aa raha,Hinglish,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-10-31,Resolved,2026-11-02,Tanker supplied temporarily,0,true
+BPL-SYN-0146,"Document verification delayed, no update on my application",English,Revenue & Certificates,document_delay,Madhya Pradesh,Bhopal,TT Nagar,2026-10-31,Resolved,2026-11-08,Application forwarded,0,true
+BPL-SYN-0147,"Govindpura me bijli baar baar jaati hai, voltage fluctuation hai",Hinglish,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-11-01,Open,,,0,true
+BPL-SYN-0148,"Frequent power cuts in Govindpura, voltage fluctuation damages appliances",English,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-11-01,Resolved,2026-11-07,Fuse replaced,0,true
+BPL-SYN-0149,Kolar Road में सीवर ओवरफ्लो हो रहा है,Hindi,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-11-01,Open,,,0,true
+BPL-SYN-0150,"Ashoka Garden me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-11-02,Open,,,0,true
+BPL-SYN-0151,Paani nahi aa raha Bairagarh me teen din se,Hinglish,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-11-02,Resolved,2026-11-09,Tanker supplied temporarily,0,true
+BPL-SYN-0152,"Govindpura में बार-बार बिजली कट रही है, वोल्टेज कम-ज्यादा होता है",Hindi,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-11-02,Resolved,2026-11-07,Fuse replaced,0,true
+BPL-SYN-0153,"Govindpura में बार-बार बिजली कट रही है, वोल्टेज कम-ज्यादा होता है",Hindi,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-11-02,Resolved,2026-11-07,Fuse replaced,0,true
+BPL-SYN-0154,"Kolar Road में नाली जाम है, गंदा पानी सड़क पर बह रहा है",Hindi,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-11-02,Resolved,2026-11-06,Drain cleaned manually,0,true
+BPL-SYN-0155,Sewer line overflow in Kolar Road again after cleaning,English,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-11-02,Resolved,2026-11-09,Drain line upgraded,0,true
+BPL-SYN-0156,"Broken road in Shahpura, repair patch came off again",English,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-11-02,Resolved,2026-11-10,Pothole patched,0,true
+BPL-SYN-0157,"Broken pipe leaking for days in Ashoka Garden, tap water is muddy",English,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-11-03,Resolved,2026-11-16,Tanker supplied temporarily,0,true
+BPL-SYN-0158,"Kolar Road में नाली जाम है, गंदा पानी सड़क पर बह रहा है",Hindi,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-11-03,Resolved,2026-11-17,Drain line upgraded,0,true
+BPL-SYN-0159,"Sadak tuti hui hai Shahpura me, gadde dobara ban gaye",Hinglish,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-11-03,Reopened,2026-11-16,Pothole patched,2,true
+BPL-SYN-0160,Pipe leakage ki wajah se Ashoka Garden me paani nahi aa raha,Hinglish,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-11-04,Resolved,2026-11-17,Tanker supplied temporarily,0,true
+BPL-SYN-0161,"Govindpura me bijli baar baar jaati hai, voltage fluctuation hai",Hinglish,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-11-04,Open,,,0,true
+BPL-SYN-0162,"Drainage choked near Kolar Road, dirty water on road",English,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-11-04,Open,,,0,true
+BPL-SYN-0163,Kolar Road में सीवर ओवरफ्लो हो रहा है,Hindi,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-11-04,Resolved,2026-11-10,Drain cleaned manually,0,true
+BPL-SYN-0164,No tap water supply in Bairagarh,English,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-11-05,Open,,,0,true
+BPL-SYN-0165,Garbage not collected in MP Nagar Zone 2 for several days,English,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-11-05,Resolved,2026-11-18,Special pickup done,0,true
+BPL-SYN-0166,"Street light off for a week near Arera Colony, bulb or fuse issue",English,Municipal Electrical Wing,streetlight,Madhya Pradesh,Bhopal,Arera Colony,2026-11-06,Resolved,2026-11-20,Bulb replaced,0,true
+BPL-SYN-0167,"Pipeline leakage in Ashoka Garden, water wasted and no proper supply",English,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-11-06,Resolved,2026-11-14,Pipeline section replaced,0,true
+BPL-SYN-0168,"Frequent power cuts in Govindpura, voltage fluctuation damages appliances",English,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-11-06,Open,,,0,true
+BPL-SYN-0169,"Sewer overflow ho raha hai Kolar Road me, safai ke baad bhi",Hinglish,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-11-06,Resolved,2026-11-19,Drain cleaned manually,0,true
+BPL-SYN-0170,"Arera Colony me street light band hai, raat ko andhera rehta hai",Hinglish,Municipal Electrical Wing,streetlight,Madhya Pradesh,Bhopal,Arera Colony,2026-11-07,Open,,,0,true
+BPL-SYN-0171,"Arera Colony me street light band hai, raat ko andhera rehta hai",Hinglish,Municipal Electrical Wing,streetlight,Madhya Pradesh,Bhopal,Arera Colony,2026-11-07,Resolved,2026-11-11,Bulb replaced,0,true
+BPL-SYN-0172,"Ashoka Garden में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-11-07,Resolved,2026-11-10,Pipeline section replaced,0,true
+BPL-SYN-0173,"Govindpura में बार-बार बिजली कट रही है, वोल्टेज कम-ज्यादा होता है",Hindi,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-11-07,Resolved,2026-11-09,Transformer upgraded,0,true
+BPL-SYN-0174,"MP Nagar Zone 2 में कचरा गाड़ी नहीं आती, कचरा जमा है",Hindi,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-11-07,Open,,,0,true
+BPL-SYN-0175,"Income certificate not issued yet, application stuck",English,Revenue & Certificates,document_delay,Madhya Pradesh,Bhopal,TT Nagar,2026-11-07,Resolved,2026-11-20,Application forwarded,0,true
+BPL-SYN-0176,No tap water supply in Bairagarh,English,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-11-08,Resolved,2026-11-21,Tanker supplied temporarily,0,true
+BPL-SYN-0177,Paani nahi aa raha Bairagarh me teen din se,Hinglish,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-11-08,Open,,,0,true
+BPL-SYN-0178,Certificate application pending for over 30 days in TT Nagar,English,Revenue & Certificates,document_delay,Madhya Pradesh,Bhopal,TT Nagar,2026-11-08,Reopened,2026-11-12,Application forwarded,2,true
+BPL-SYN-0179,"Arera Colony में बल्ब फ्यूज है, लाइट नहीं जल रही",Hindi,Municipal Electrical Wing,streetlight,Madhya Pradesh,Bhopal,Arera Colony,2026-11-09,Open,,,0,true
+BPL-SYN-0180,Pipe leakage ki wajah se Ashoka Garden me paani nahi aa raha,Hinglish,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-11-10,Reopened,2026-11-20,Tanker supplied temporarily,2,true
+BPL-SYN-0181,"Shahpura me road par bade gadde hain, accident ka darr hai",Hinglish,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-11-10,Resolved,2026-11-17,Pothole patched,0,true
+BPL-SYN-0182,"Income certificate not issued yet, application stuck",English,Revenue & Certificates,document_delay,Madhya Pradesh,Bhopal,TT Nagar,2026-11-10,Resolved,2026-11-17,Application forwarded,0,true
+BPL-SYN-0183,"Pipeline leakage in Ashoka Garden, water wasted and no proper supply",English,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-11-11,Resolved,2026-11-20,Pipeline section replaced,0,true
+BPL-SYN-0184,"Govindpura me bijli baar baar jaati hai, voltage fluctuation hai",Hinglish,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-11-11,Open,,,0,true
+BPL-SYN-0185,"Govindpura me bijli baar baar jaati hai, voltage fluctuation hai",Hinglish,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-11-12,Resolved,2026-11-25,Fuse replaced,0,true
+BPL-SYN-0186,"Drainage choked near Kolar Road, dirty water on road",English,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-11-12,Resolved,2026-11-17,Drain cleaned manually,0,true
+BPL-SYN-0187,"Broken pipe leaking for days in Ashoka Garden, tap water is muddy",English,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-11-13,Resolved,2026-11-17,Tanker supplied temporarily,0,true
+BPL-SYN-0188,MP Nagar Zone 2 में कई दिनों से कचरा नहीं उठाया गया,Hindi,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-11-13,Resolved,2026-11-22,Route and schedule revised,0,true
+BPL-SYN-0189,"Ashoka Garden में पाइप फटा हुआ है, लीकेज से पानी बर्बाद हो रहा है",Hindi,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-11-14,Resolved,2026-11-19,Pipeline section replaced,0,true
+BPL-SYN-0190,Bairagarh में तीन दिन से पानी नहीं आ रहा,Hindi,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-11-14,Resolved,2026-11-20,Pipeline section replaced,0,true
+BPL-SYN-0191,"Drain blocked in Kolar Road, sewage overflowing on the street",English,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-11-14,Resolved,2026-11-23,Drain cleaned manually,0,true
+BPL-SYN-0192,"MP Nagar Zone 2 में कचरा गाड़ी नहीं आती, कचरा जमा है",Hindi,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-11-14,Resolved,2026-11-22,Special pickup done,0,true
+BPL-SYN-0193,Kuda kai din se nahi uthaya gaya MP Nagar Zone 2 me,Hinglish,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-11-14,Open,,,0,true
+BPL-SYN-0194,"Water not coming in Bairagarh, supply timing is irregular",English,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-11-15,Reopened,2026-11-20,Tanker supplied temporarily,2,true
+BPL-SYN-0195,"MP Nagar Zone 2 me kachra gadi nahi aa rahi, kachra jama hai",Hinglish,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-11-15,Resolved,2026-11-21,Special pickup done,0,true
+BPL-SYN-0196,"MP Nagar Zone 2 में कचरा गाड़ी नहीं आती, कचरा जमा है",Hindi,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-11-15,Resolved,2026-11-18,Route and schedule revised,0,true
+BPL-SYN-0197,Bairagarh में नल में पानी की सप्लाई बंद है,Hindi,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-11-16,Reopened,2026-11-25,Tanker supplied temporarily,1,true
+BPL-SYN-0198,Streetlights keep going off at night in Arera Colony,English,Municipal Electrical Wing,streetlight,Madhya Pradesh,Bhopal,Arera Colony,2026-11-17,Open,,,0,true
+BPL-SYN-0199,"Pipeline leakage in Ashoka Garden, water wasted and no proper supply",English,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-11-17,Resolved,2026-11-23,Tanker supplied temporarily,0,true
+BPL-SYN-0200,"Ashoka Garden में पाइप फटा हुआ है, लीकेज से पानी बर्बाद हो रहा है",Hindi,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-11-17,Open,,,0,true
+BPL-SYN-0201,"MP Nagar Zone 2 me kachra gadi nahi aa rahi, kachra jama hai",Hinglish,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-11-17,Resolved,2026-11-24,Route and schedule revised,0,true
+BPL-SYN-0202,TT Nagar से जमा प्रमाण पत्र आवेदन 30 दिन से लंबित है,Hindi,Revenue & Certificates,document_delay,Madhya Pradesh,Bhopal,TT Nagar,2026-11-17,Open,,,0,true
+BPL-SYN-0203,"Street light off for a week near Arera Colony, bulb or fuse issue",English,Municipal Electrical Wing,streetlight,Madhya Pradesh,Bhopal,Arera Colony,2026-11-18,Open,,,0,true
+BPL-SYN-0204,"Ashoka Garden में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-11-18,Open,,,0,true
+BPL-SYN-0205,Bairagarh में नल में पानी की सप्लाई बंद है,Hindi,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-11-18,Open,,,0,true
+BPL-SYN-0206,"Drainage choked near Kolar Road, dirty water on road",English,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-11-18,Resolved,2026-11-20,Drain line upgraded,0,true
+BPL-SYN-0207,Garbage not collected in MP Nagar Zone 2 for several days,English,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-11-18,Open,,,0,true
+BPL-SYN-0208,Sewer line overflow in Kolar Road again after cleaning,English,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-11-19,Open,,,0,true
+BPL-SYN-0209,Sewer line overflow in Kolar Road again after cleaning,English,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-11-20,Open,,,0,true
+BPL-SYN-0210,Kolar Road में सीवर ओवरफ्लो हो रहा है,Hindi,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-11-20,Resolved,2026-11-25,Drain cleaned manually,0,true
+BPL-SYN-0211,"MP Nagar Zone 2 में कचरा गाड़ी नहीं आती, कचरा जमा है",Hindi,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-11-20,Open,,,0,true
+BPL-SYN-0212,Paani nahi aa raha Bairagarh me teen din se,Hinglish,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-11-22,Open,,,0,true
+BPL-SYN-0213,"MP Nagar Zone 2 me kachra gadi nahi aa rahi, kachra jama hai",Hinglish,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-11-22,Open,,,0,true
+BPL-SYN-0214,TT Nagar से जमा प्रमाण पत्र आवेदन 30 दिन से लंबित है,Hindi,Revenue & Certificates,document_delay,Madhya Pradesh,Bhopal,TT Nagar,2026-11-22,Open,,,0,true
+BPL-SYN-0215,"Ashoka Garden में पाइप फटा हुआ है, लीकेज से पानी बर्बाद हो रहा है",Hindi,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Ashoka Garden,2026-11-23,Open,,,0,true
+BPL-SYN-0216,"Frequent power cuts in Govindpura, voltage fluctuation damages appliances",English,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-11-23,Open,,,0,true
+BPL-SYN-0217,"Frequent power cuts in Govindpura, voltage fluctuation damages appliances",English,Electricity Distribution,electricity,Madhya Pradesh,Bhopal,Govindpura,2026-11-23,Open,,,0,true
+BPL-SYN-0218,"Kolar Road me nali jam hai, ganda paani road par aa raha hai",Hinglish,Urban Drainage Wing,drainage,Madhya Pradesh,Bhopal,Kolar Road,2026-11-23,Open,,,0,true
+BPL-SYN-0219,MP Nagar Zone 2 में कई दिनों से कचरा नहीं उठाया गया,Hindi,Municipal Sanitation,garbage_collection,Madhya Pradesh,Bhopal,MP Nagar Zone 2,2026-11-23,Open,,,0,true
+BPL-SYN-0220,"Streetlight not working in Arera Colony, area is dark at night",English,Municipal Electrical Wing,streetlight,Madhya Pradesh,Bhopal,Arera Colony,2026-11-24,Open,,,0,true
+BPL-SYN-0221,"Shahpura में सड़क टूटी हुई है, गड्ढे भरे नहीं गए",Hindi,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-11-24,Open,,,0,true
+BPL-SYN-0222,Certificate application pending for over 30 days in TT Nagar,English,Revenue & Certificates,document_delay,Madhya Pradesh,Bhopal,TT Nagar,2026-11-24,Open,,,0,true
+BPL-SYN-0223,No tap water supply in Bairagarh,English,Public Health Engineering,water_supply,Madhya Pradesh,Bhopal,Bairagarh,2026-11-25,Open,,,0,true
+BPL-SYN-0224,"Shahpura में सड़क पर बड़े गड्ढे हैं, दोपहिया वाहनों के लिए खतरनाक",Hindi,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-11-25,Open,,,0,true
+BPL-SYN-0225,"Shahpura me road par bade gadde hain, accident ka darr hai",Hinglish,Public Works Department,road_damage,Madhya Pradesh,Bhopal,Shahpura,2026-11-25,Open,,,0,true

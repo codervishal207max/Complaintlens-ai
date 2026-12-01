@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+*.db
+.venv/
+node_modules/
+dist/
+.pytest_cache/
+.DS_Store
+dataset/geo/*.geojson
+dataset/geo/SOURCES.json
+dataset/geo/wards/*.geojson

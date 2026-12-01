@@ -1,0 +1,17 @@
+services:
+  db:
+    image: postgres:16
+    environment: { POSTGRES_USER: complaintlens, POSTGRES_PASSWORD: complaintlens, POSTGRES_DB: complaintlens }
+    ports: ["5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+  backend:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    environment:
+      DATABASE_URL: postgresql://complaintlens:complaintlens@db:5432/complaintlens
+      CORS_ORIGINS: http://localhost:5173
+      EMBEDDING_BACKEND: auto
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+    ports: ["8000:8000"]
+    depends_on: [db]
+volumes:
+  pgdata:

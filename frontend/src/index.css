@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --canvas: #08111f;
+    --surface: #0d1929;
+    --surface-raised: #111f32;
+    --surface-hover: #172740;
+    --border: #20324a;
+    --text: #eef5ff;
+    --muted: #91a4bc;
+    --accent: #37c8b7;
+    --accent-strong: #23a996;
+  }
+
+  * { scrollbar-width: thin; scrollbar-color: #314761 #0a1524; }
+  body {
+    @apply antialiased;
+    background:
+      radial-gradient(circle at 82% -10%, rgba(55, 200, 183, 0.08), transparent 28rem),
+      var(--canvas);
+    color: var(--text);
+  }
+  button, input, select, textarea { font: inherit; }
+  ::selection { background: rgba(55, 200, 183, 0.28); color: #fff; }
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl;
+    border: 1px solid var(--border);
+    background: linear-gradient(145deg, rgba(17, 31, 50, 0.96), rgba(13, 25, 41, 0.96));
+    box-shadow: 0 12px 28px rgba(2, 8, 18, 0.18);
+  }
+  .input {
+    @apply w-full rounded-lg px-3 py-2 text-sm;
+    border: 1px solid var(--border);
+    background: #0a1625;
+    color: var(--text);
+  }
+  .input::placeholder { color: #6f8299; }
+  .input:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3px rgba(55, 200, 183, 0.12); }
+  .label { @apply mb-1 block text-xs font-medium uppercase tracking-wide; color: var(--muted); }
+  .th { @apply px-3 py-2 text-left text-xs font-semibold uppercase tracking-wide; color: var(--muted); }
+  .td { @apply px-3 py-2 text-sm align-top; }
+}
+
+/* Shared Tailwind text and surface tones */
+.text-slate-900, .text-slate-800, .text-slate-700 { color: #eef5ff !important; }
+.text-slate-600 { color: #b1bfd0 !important; }
+.text-slate-500 { color: var(--muted) !important; }
+.text-slate-400 { color: #7388a0 !important; }
+.text-brand-900, .text-brand-700, .text-brand-600 { color: #55d7c7 !important; }
+.text-emerald-600 { color: #55d6a8 !important; }
+.text-amber-600 { color: #f7c86b !important; }
+.text-red-600 { color: #fb8997 !important; }
+
+.bg-white { background-color: var(--surface) !important; }
+.bg-slate-50, .bg-slate-100 { background-color: #111f32 !important; }
+.border-slate-200, .border-slate-300 { border-color: var(--border) !important; }
+.divide-slate-200 > :not([hidden]) ~ :not([hidden]),
+.divide-slate-100 > :not([hidden]) ~ :not([hidden]) { border-color: var(--border) !important; }
+.hover\:bg-slate-50:hover, .hover\:bg-slate-100:hover { background-color: var(--surface-hover) !important; }
+
+.bg-brand-50 { background-color: rgba(55, 200, 183, 0.12) !important; }
+.bg-amber-50 { background-color: rgba(247, 200, 107, 0.08) !important; }
+.border-amber-200 { border-color: rgba(247, 200, 107, 0.22) !important; }
+.text-amber-900 { color: #f0d49a !important; }
+.bg-emerald-100 { background-color: rgba(85, 214, 168, 0.14) !important; }
+.text-emerald-800 { color: #79dfb9 !important; }
+.bg-red-100 { background-color: rgba(251, 137, 151, 0.13) !important; }
+.text-red-800 { color: #ff9dab !important; }
+.bg-amber-100 { background-color: rgba(247, 200, 107, 0.14) !important; }
+.text-amber-800 { color: #f9d88c !important; }
+
+select option { background: #0d1929; color: var(--text); }
+table { border-collapse: separate; border-spacing: 0; }
+table tbody tr { transition: background-color 150ms ease; }
+
+/* Scrollbars and chart readability */
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line { stroke: #20324a; }
+.recharts-text { fill: #91a4bc; }
+.recharts-tooltip-wrapper { outline: none; }
+.recharts-default-tooltip {
+  border: 1px solid var(--border) !important;
+  background: #101e30 !important;
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(2, 8, 18, 0.35);
+}
+
+.leaflet-container { background: #091524; }
+.leaflet-control-zoom a,
+.leaflet-control-layers,
+.leaflet-bar a {
+  border-color: var(--border) !important;
+  background: #101e30 !important;
+  color: var(--text) !important;
+}

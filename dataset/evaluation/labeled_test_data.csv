@@ -1,0 +1,687 @@
+complaint_id,description,language,category,hotspot_cause
+DEMO-00001,Ward 20 me paani ka pressure bahut kam hai,Hinglish,water_supply,pressure
+DEMO-00002,"Nal me pressure kam aata hai Ward 20 me, tanki nahi bharti",Hinglish,water_supply,pressure
+DEMO-00003,"Very low water pressure in Ward 20, tank does not fill",English,water_supply,pressure
+DEMO-00004,Ward 19 में कई दिनों से कचरा नहीं उठाया गया,Hindi,garbage_collection,missed
+DEMO-00005,Ward 20 में नल में पानी का प्रेशर नहीं आता,Hindi,water_supply,pressure
+DEMO-00006,Ward 20 में नल में पानी का प्रेशर नहीं आता,Hindi,water_supply,pressure
+DEMO-00007,"Very low water pressure in Ward 20, tank does not fill",English,water_supply,pressure
+DEMO-00008,"Ward 19 में कचरा गाड़ी नहीं आती, कचरा जमा है",Hindi,garbage_collection,missed
+DEMO-00009,Kuda kai din se nahi uthaya gaya Ward 19 me,Hinglish,garbage_collection,missed
+DEMO-00010,Ward 20 me paani ka pressure bahut kam hai,Hinglish,water_supply,pressure
+DEMO-00011,Ward 20 me paani ka pressure bahut kam hai,Hinglish,water_supply,pressure
+DEMO-00012,"Water pipe leaking on the main road near Ward 4, supply is very weak",English,water_supply,leak
+DEMO-00013,"Water pipe leaking on the main road near Ward 4, supply is very weak",English,water_supply,leak
+DEMO-00014,Kuda kai din se nahi uthaya gaya Ward 19 me,Hinglish,garbage_collection,missed
+DEMO-00015,"Overflowing dustbins near Ward 19, collection missed again",English,garbage_collection,missed
+DEMO-00016,"Ward 19 me kachra gadi nahi aa rahi, kachra jama hai",Hinglish,garbage_collection,missed
+DEMO-00017,"Water pipe leaking on the main road near Ward 4, supply is very weak",English,water_supply,leak
+DEMO-00018,"Water pipe leaking on the main road near Ward 4, supply is very weak",English,water_supply,leak
+DEMO-00019,Ward 20 में नल में पानी का प्रेशर नहीं आता,Hindi,water_supply,pressure
+DEMO-00020,Water pressure is extremely low in Ward 20,English,water_supply,pressure
+DEMO-00021,Kuda kai din se nahi uthaya gaya Ward 19 me,Hinglish,garbage_collection,missed
+DEMO-00022,"Ward 4 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00023,"Ward 4 में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,water_supply,leak
+DEMO-00024,"Nal me pressure kam aata hai Ward 20 me, tanki nahi bharti",Hinglish,water_supply,pressure
+DEMO-00025,"Ward 4 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00026,"Nal me pressure kam aata hai Ward 20 me, tanki nahi bharti",Hinglish,water_supply,pressure
+DEMO-00027,"Overflowing dustbins near Ward 19, collection missed again",English,garbage_collection,missed
+DEMO-00028,Pipe leakage ki wajah se Ward 4 me paani nahi aa raha,Hinglish,water_supply,leak
+DEMO-00029,"Ward 4 में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,water_supply,leak
+DEMO-00030,Water pressure is extremely low in Ward 20,English,water_supply,pressure
+DEMO-00031,"Ward 19 me kachra gadi nahi aa rahi, kachra jama hai",Hinglish,garbage_collection,missed
+DEMO-00032,Ward 20 में नल में पानी का प्रेशर नहीं आता,Hindi,water_supply,pressure
+DEMO-00033,"Water pipe leaking on the main road near Ward 4, supply is very weak",English,water_supply,leak
+DEMO-00034,"Ward 13 me street light band hai, raat ko andhera rehta hai",Hinglish,streetlight,fuse
+DEMO-00035,"Broken pipe leaking for days in Ward 4, tap water is muddy",English,water_supply,leak
+DEMO-00036,"Garbage van does not come to Ward 19, waste piling up",English,garbage_collection,missed
+DEMO-00037,"Ward 4 में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,water_supply,leak
+DEMO-00038,Water reaches Ward 20 with almost no pressure in the morning,English,water_supply,pressure
+DEMO-00039,Garbage not collected in Ward 19 for several days,English,garbage_collection,missed
+DEMO-00040,Ward 19 में कई दिनों से कचरा नहीं उठाया गया,Hindi,garbage_collection,missed
+DEMO-00041,"Ward 4 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00042,Water reaches Ward 20 with almost no pressure in the morning,English,water_supply,pressure
+DEMO-00043,Pipe leakage ki wajah se Ward 4 me paani nahi aa raha,Hinglish,water_supply,leak
+DEMO-00044,"Ward 4 में पाइप फटा हुआ है, लीकेज से पानी बर्बाद हो रहा है",Hindi,water_supply,leak
+DEMO-00045,"Water pipe leaking on the main road near Ward 4, supply is very weak",English,water_supply,leak
+DEMO-00046,"Streetlight not working in Ward 13, area is dark at night",English,streetlight,fuse
+DEMO-00047,"Streetlight not working in Ward 13, area is dark at night",English,streetlight,fuse
+DEMO-00048,Ward 20 में नल में पानी का प्रेशर नहीं आता,Hindi,water_supply,pressure
+DEMO-00049,"Ward 13 में बल्ब फ्यूज है, लाइट नहीं जल रही",Hindi,streetlight,fuse
+DEMO-00050,Streetlights keep going off at night in Ward 13,English,streetlight,fuse
+DEMO-00051,"Ward 13 में बल्ब फ्यूज है, लाइट नहीं जल रही",Hindi,streetlight,fuse
+DEMO-00052,Ward 20 me paani ka pressure bahut kam hai,Hinglish,water_supply,pressure
+DEMO-00053,Ward 20 में नल में पानी का प्रेशर नहीं आता,Hindi,water_supply,pressure
+DEMO-00054,Water pressure is extremely low in Ward 20,English,water_supply,pressure
+DEMO-00055,"Street light off for a week near Ward 13, bulb or fuse issue",English,streetlight,fuse
+DEMO-00056,"Garbage van does not come to Ward 19, waste piling up",English,garbage_collection,missed
+DEMO-00057,"Ward 13 में स्ट्रीट लाइट बंद है, रात में अंधेरा रहता है",Hindi,streetlight,fuse
+DEMO-00058,"Ward 4 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00059,"Ward 19 me kachra gadi nahi aa rahi, kachra jama hai",Hinglish,garbage_collection,missed
+DEMO-00060,"Ward 4 में पाइप फटा हुआ है, लीकेज से पानी बर्बाद हो रहा है",Hindi,water_supply,leak
+DEMO-00061,"Overflowing dustbins near Ward 19, collection missed again",English,garbage_collection,missed
+DEMO-00062,"Streetlight not working in Ward 13, area is dark at night",English,streetlight,fuse
+DEMO-00063,"Garbage van does not come to Ward 19, waste piling up",English,garbage_collection,missed
+DEMO-00064,Ward 20 me paani ka pressure bahut kam hai,Hinglish,water_supply,pressure
+DEMO-00065,"Ward 4 में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,water_supply,leak
+DEMO-00066,Water reaches Ward 20 with almost no pressure in the morning,English,water_supply,pressure
+DEMO-00067,"Ward 4 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00068,"Ward 4 में पाइप फटा हुआ है, लीकेज से पानी बर्बाद हो रहा है",Hindi,water_supply,leak
+DEMO-00069,"Ward 19 में कचरा गाड़ी नहीं आती, कचरा जमा है",Hindi,garbage_collection,missed
+DEMO-00070,Ward 20 me paani ka pressure bahut kam hai,Hinglish,water_supply,pressure
+DEMO-00071,Water reaches Ward 16 with almost no pressure in the morning,English,water_supply,pressure
+DEMO-00072,Pipe leakage ki wajah se Ward 4 me paani nahi aa raha,Hinglish,water_supply,leak
+DEMO-00073,"Very low water pressure in Ward 16, tank does not fill",English,water_supply,pressure
+DEMO-00074,"Nal me pressure kam aata hai Ward 16 me, tanki nahi bharti",Hinglish,water_supply,pressure
+DEMO-00075,Water reaches Ward 20 with almost no pressure in the morning,English,water_supply,pressure
+DEMO-00076,Water reaches Ward 16 with almost no pressure in the morning,English,water_supply,pressure
+DEMO-00077,Kuda kai din se nahi uthaya gaya Ward 19 me,Hinglish,garbage_collection,missed
+DEMO-00078,Pipe leakage ki wajah se Ward 4 me paani nahi aa raha,Hinglish,water_supply,leak
+DEMO-00079,"Ward 13 में स्ट्रीट लाइट बंद है, रात में अंधेरा रहता है",Hindi,streetlight,fuse
+DEMO-00080,Ward 20 में पानी का दबाव बहुत कम है,Hindi,water_supply,pressure
+DEMO-00081,"Ward 4 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00082,"Broken pipe leaking for days in Ward 4, tap water is muddy",English,water_supply,leak
+DEMO-00083,"Ward 19 में कचरा गाड़ी नहीं आती, कचरा जमा है",Hindi,garbage_collection,missed
+DEMO-00084,"Ward 4 में पाइप फटा हुआ है, लीकेज से पानी बर्बाद हो रहा है",Hindi,water_supply,leak
+DEMO-00085,"Ward 4 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00086,"Ward 4 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00087,"Ward 13 में बल्ब फ्यूज है, लाइट नहीं जल रही",Hindi,streetlight,fuse
+DEMO-00088,Ward 16 me paani ka pressure bahut kam hai,Hinglish,water_supply,pressure
+DEMO-00089,Ward 20 में नल में पानी का प्रेशर नहीं आता,Hindi,water_supply,pressure
+DEMO-00090,Water pressure is extremely low in Ward 20,English,water_supply,pressure
+DEMO-00091,Water pressure is extremely low in Ward 20,English,water_supply,pressure
+DEMO-00092,Streetlights keep going off at night in Ward 13,English,streetlight,fuse
+DEMO-00093,Ward 16 में पानी का दबाव बहुत कम है,Hindi,water_supply,pressure
+DEMO-00094,Ward 20 में पानी का दबाव बहुत कम है,Hindi,water_supply,pressure
+DEMO-00095,"Ward 13 में बल्ब फ्यूज है, लाइट नहीं जल रही",Hindi,streetlight,fuse
+DEMO-00096,Ward 20 में नल में पानी का प्रेशर नहीं आता,Hindi,water_supply,pressure
+DEMO-00097,"Water pipe leaking on the main road near Ward 4, supply is very weak",English,water_supply,leak
+DEMO-00098,Water reaches Ward 16 with almost no pressure in the morning,English,water_supply,pressure
+DEMO-00099,"Nal me pressure kam aata hai Ward 16 me, tanki nahi bharti",Hinglish,water_supply,pressure
+DEMO-00100,"Very low water pressure in Ward 16, tank does not fill",English,water_supply,pressure
+DEMO-00101,"Ward 13 में स्ट्रीट लाइट बंद है, रात में अंधेरा रहता है",Hindi,streetlight,fuse
+DEMO-00102,Ward 16 में नल में पानी का प्रेशर नहीं आता,Hindi,water_supply,pressure
+DEMO-00103,"Streetlight not working in Ward 13, area is dark at night",English,streetlight,fuse
+DEMO-00104,"Ward 13 में स्ट्रीट लाइट बंद है, रात में अंधेरा रहता है",Hindi,streetlight,fuse
+DEMO-00105,"Ward 4 में पाइप फटा हुआ है, लीकेज से पानी बर्बाद हो रहा है",Hindi,water_supply,leak
+DEMO-00106,"Water pipe leaking on the main road near Ward 4, supply is very weak",English,water_supply,leak
+DEMO-00107,"Income certificate not issued yet, application stuck",English,document_delay,pending
+DEMO-00108,Kuda kai din se nahi uthaya gaya Ward 19 me,Hinglish,garbage_collection,missed
+DEMO-00109,"Ward 4 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00110,"Ward 4 में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,water_supply,leak
+DEMO-00111,"Nal me pressure kam aata hai Ward 16 me, tanki nahi bharti",Hinglish,water_supply,pressure
+DEMO-00112,Street light baar baar band ho jaati hai Ward 13 me,Hinglish,streetlight,fuse
+DEMO-00113,Ward 3 से जमा प्रमाण पत्र आवेदन 30 दिन से लंबित है,Hindi,document_delay,pending
+DEMO-00114,"Certificate ka application 30 din se pending hai, update nahi mila",Hinglish,document_delay,pending
+DEMO-00115,"Certificate ka application 30 din se pending hai, update nahi mila",Hinglish,document_delay,pending
+DEMO-00116,"Nal me pressure kam aata hai Ward 16 me, tanki nahi bharti",Hinglish,water_supply,pressure
+DEMO-00117,"Nal me pressure kam aata hai Ward 16 me, tanki nahi bharti",Hinglish,water_supply,pressure
+DEMO-00118,"Transformer trip ho raha hai Ward 15 me, bijli nahi hai",Hinglish,electricity,outage
+DEMO-00119,Water pressure is extremely low in Ward 20,English,water_supply,pressure
+DEMO-00120,"Very low water pressure in Ward 16, tank does not fill",English,water_supply,pressure
+DEMO-00121,Ward 16 में पानी का दबाव बहुत कम है,Hindi,water_supply,pressure
+DEMO-00122,"Ward 4 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00123,"Pipeline leakage in Ward 4, water wasted and no proper supply",English,water_supply,leak
+DEMO-00124,Ward 20 में नल में पानी का प्रेशर नहीं आता,Hindi,water_supply,pressure
+DEMO-00125,"Certificate ka application 30 din se pending hai, update nahi mila",Hinglish,document_delay,pending
+DEMO-00126,"Pipeline leakage in Ward 4, water wasted and no proper supply",English,water_supply,leak
+DEMO-00127,"Transformer trip ho raha hai Ward 15 me, bijli nahi hai",Hinglish,electricity,outage
+DEMO-00128,"Broken pipe leaking for days in Ward 4, tap water is muddy",English,water_supply,leak
+DEMO-00129,"Frequent power cuts in Ward 15, voltage fluctuation damages appliances",English,electricity,outage
+DEMO-00130,Kuda kai din se nahi uthaya gaya Ward 19 me,Hinglish,garbage_collection,missed
+DEMO-00131,"Streetlight not working in Ward 13, area is dark at night",English,streetlight,fuse
+DEMO-00132,Ward 16 me paani ka pressure bahut kam hai,Hinglish,water_supply,pressure
+DEMO-00133,Ward 16 में नल में पानी का प्रेशर नहीं आता,Hindi,water_supply,pressure
+DEMO-00134,Ward 3 से जमा प्रमाण पत्र आवेदन 30 दिन से लंबित है,Hindi,document_delay,pending
+DEMO-00135,"Ward 15 me bijli baar baar jaati hai, voltage fluctuation hai",Hinglish,electricity,outage
+DEMO-00136,Ward 20 में नल में पानी का प्रेशर नहीं आता,Hindi,water_supply,pressure
+DEMO-00137,"Ward 4 में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,water_supply,leak
+DEMO-00138,Ward 3 से जमा प्रमाण पत्र आवेदन 30 दिन से लंबित है,Hindi,document_delay,pending
+DEMO-00139,"Water pipe leaking on the main road near Ward 4, supply is very weak",English,water_supply,leak
+DEMO-00140,Water pressure is extremely low in Ward 16,English,water_supply,pressure
+DEMO-00141,Pipe leakage ki wajah se Ward 4 me paani nahi aa raha,Hinglish,water_supply,leak
+DEMO-00142,Ward 16 में नल में पानी का प्रेशर नहीं आता,Hindi,water_supply,pressure
+DEMO-00143,Streetlights keep going off at night in Ward 13,English,streetlight,fuse
+DEMO-00144,Ward 20 me paani ka pressure bahut kam hai,Hinglish,water_supply,pressure
+DEMO-00145,"Ward 4 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00146,No electricity in Ward 15 for hours daily,English,electricity,outage
+DEMO-00147,Ward 15 में ट्रांसफार्मर बार बार ट्रिप हो रहा है,Hindi,electricity,outage
+DEMO-00148,Ward 16 में पानी का दबाव बहुत कम है,Hindi,water_supply,pressure
+DEMO-00149,Ward 20 में पानी का दबाव बहुत कम है,Hindi,water_supply,pressure
+DEMO-00150,Ward 20 में पानी का दबाव बहुत कम है,Hindi,water_supply,pressure
+DEMO-00151,"Ward 19 me kachra gadi nahi aa rahi, kachra jama hai",Hinglish,garbage_collection,missed
+DEMO-00152,Ward 20 में नल में पानी का प्रेशर नहीं आता,Hindi,water_supply,pressure
+DEMO-00153,"Ward 4 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00154,No electricity in Ward 15 for hours daily,English,electricity,outage
+DEMO-00155,Pipe leakage ki wajah se Ward 4 me paani nahi aa raha,Hinglish,water_supply,leak
+DEMO-00156,"Street light off for a week near Ward 13, bulb or fuse issue",English,streetlight,fuse
+DEMO-00157,Ward 16 में पानी का दबाव बहुत कम है,Hindi,water_supply,pressure
+DEMO-00158,Ward 3 से जमा प्रमाण पत्र आवेदन 30 दिन से लंबित है,Hindi,document_delay,pending
+DEMO-00159,"Ward 4 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00160,"Streetlight not working in Ward 13, area is dark at night",English,streetlight,fuse
+DEMO-00161,"Ward 13 में बल्ब फ्यूज है, लाइट नहीं जल रही",Hindi,streetlight,fuse
+DEMO-00162,"Water pipe leaking on the main road near Ward 4, supply is very weak",English,water_supply,leak
+DEMO-00163,Transformer tripping repeatedly near Ward 15,English,electricity,outage
+DEMO-00164,"Ward 4 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00165,"Document verification delayed, no update on my application",English,document_delay,pending
+DEMO-00166,"Income certificate not issued yet, application stuck",English,document_delay,pending
+DEMO-00167,"Overflowing dustbins near Ward 19, collection missed again",English,garbage_collection,missed
+DEMO-00168,Pipe leakage ki wajah se Ward 4 me paani nahi aa raha,Hinglish,water_supply,leak
+DEMO-00169,"Transformer trip ho raha hai Ward 15 me, bijli nahi hai",Hinglish,electricity,outage
+DEMO-00170,"Ward 13 me street light band hai, raat ko andhera rehta hai",Hinglish,streetlight,fuse
+DEMO-00171,"Nal me pressure kam aata hai Ward 20 me, tanki nahi bharti",Hinglish,water_supply,pressure
+DEMO-00172,"Ward 19 me kachra gadi nahi aa rahi, kachra jama hai",Hinglish,garbage_collection,missed
+DEMO-00173,Ward 19 में कई दिनों से कचरा नहीं उठाया गया,Hindi,garbage_collection,missed
+DEMO-00174,Water reaches Ward 20 with almost no pressure in the morning,English,water_supply,pressure
+DEMO-00175,आय प्रमाण पत्र अभी तक जारी नहीं हुआ,Hindi,document_delay,pending
+DEMO-00176,Ward 16 me paani ka pressure bahut kam hai,Hinglish,water_supply,pressure
+DEMO-00177,Ward 3 से जमा प्रमाण पत्र आवेदन 30 दिन से लंबित है,Hindi,document_delay,pending
+DEMO-00178,No electricity in Ward 15 for hours daily,English,electricity,outage
+DEMO-00179,"Ward 15 me bijli baar baar jaati hai, voltage fluctuation hai",Hinglish,electricity,outage
+DEMO-00180,"Income certificate not issued yet, application stuck",English,document_delay,pending
+DEMO-00181,"Pipeline leakage in Ward 4, water wasted and no proper supply",English,water_supply,leak
+DEMO-00182,"Ward 13 में स्ट्रीट लाइट बंद है, रात में अंधेरा रहता है",Hindi,streetlight,fuse
+DEMO-00183,"Ward 15 में बार-बार बिजली कट रही है, वोल्टेज कम-ज्यादा होता है",Hindi,electricity,outage
+DEMO-00184,Ward 16 में पानी का दबाव बहुत कम है,Hindi,water_supply,pressure
+DEMO-00185,"Frequent power cuts in Ward 15, voltage fluctuation damages appliances",English,electricity,outage
+DEMO-00186,"Nal me pressure kam aata hai Ward 16 me, tanki nahi bharti",Hinglish,water_supply,pressure
+DEMO-00187,Ward 15 में ट्रांसफार्मर बार बार ट्रिप हो रहा है,Hindi,electricity,outage
+DEMO-00188,"Broken pipe leaking for days in Ward 4, tap water is muddy",English,water_supply,leak
+DEMO-00189,Streetlights keep going off at night in Ward 13,English,streetlight,fuse
+DEMO-00190,Ward 20 me paani ka pressure bahut kam hai,Hinglish,water_supply,pressure
+DEMO-00191,Ward 3 से जमा प्रमाण पत्र आवेदन 30 दिन से लंबित है,Hindi,document_delay,pending
+DEMO-00192,"Transformer trip ho raha hai Ward 15 me, bijli nahi hai",Hinglish,electricity,outage
+DEMO-00193,"Pipeline leakage in Ward 4, water wasted and no proper supply",English,water_supply,leak
+DEMO-00194,Certificate application pending for over 30 days in Ward 3,English,document_delay,pending
+DEMO-00195,Ward 16 me paani ka pressure bahut kam hai,Hinglish,water_supply,pressure
+DEMO-00196,Ward 20 me paani ka pressure bahut kam hai,Hinglish,water_supply,pressure
+DEMO-00197,Water reaches Ward 16 with almost no pressure in the morning,English,water_supply,pressure
+DEMO-00198,"Certificate ka application 30 din se pending hai, update nahi mila",Hinglish,document_delay,pending
+DEMO-00199,Pipe leakage ki wajah se Ward 4 me paani nahi aa raha,Hinglish,water_supply,leak
+DEMO-00200,Ward 20 में पानी का दबाव बहुत कम है,Hindi,water_supply,pressure
+DEMO-00201,Certificate application pending for over 30 days in Ward 3,English,document_delay,pending
+DEMO-00202,Street light baar baar band ho jaati hai Ward 13 me,Hinglish,streetlight,fuse
+DEMO-00203,"Ward 4 में पाइप फटा हुआ है, लीकेज से पानी बर्बाद हो रहा है",Hindi,water_supply,leak
+DEMO-00204,"Pipeline leakage in Ward 4, water wasted and no proper supply",English,water_supply,leak
+DEMO-00205,Transformer tripping repeatedly near Ward 15,English,electricity,outage
+DEMO-00206,"Very low water pressure in Ward 20, tank does not fill",English,water_supply,pressure
+DEMO-00207,"Ward 13 में बल्ब फ्यूज है, लाइट नहीं जल रही",Hindi,streetlight,fuse
+DEMO-00208,Ward 18 में नल में पानी की सप्लाई बंद है,Hindi,water_supply,none
+DEMO-00209,"Broken pipe leaking for days in Ward 4, tap water is muddy",English,water_supply,leak
+DEMO-00210,"Document verification delayed, no update on my application",English,document_delay,pending
+DEMO-00211,Street light baar baar band ho jaati hai Ward 13 me,Hinglish,streetlight,fuse
+DEMO-00212,"Streetlight not working in Ward 13, area is dark at night",English,streetlight,fuse
+DEMO-00213,Ward 16 में पानी का दबाव बहुत कम है,Hindi,water_supply,pressure
+DEMO-00214,आय प्रमाण पत्र अभी तक जारी नहीं हुआ,Hindi,document_delay,pending
+DEMO-00215,"Nal me pressure kam aata hai Ward 16 me, tanki nahi bharti",Hinglish,water_supply,pressure
+DEMO-00216,"Nal me pressure kam aata hai Ward 20 me, tanki nahi bharti",Hinglish,water_supply,pressure
+DEMO-00217,"Overflowing dustbins near Ward 19, collection missed again",English,garbage_collection,missed
+DEMO-00218,"Ward 4 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00219,आय प्रमाण पत्र अभी तक जारी नहीं हुआ,Hindi,document_delay,pending
+DEMO-00220,"Overflowing dustbins near Ward 19, collection missed again",English,garbage_collection,missed
+DEMO-00221,Paani nahi aa raha Ward 18 me teen din se,Hinglish,water_supply,none
+DEMO-00222,"Broken pipe leaking for days in Ward 4, tap water is muddy",English,water_supply,leak
+DEMO-00223,"Certificate ka application 30 din se pending hai, update nahi mila",Hinglish,document_delay,pending
+DEMO-00224,"Ward 15 में बार-बार बिजली कट रही है, वोल्टेज कम-ज्यादा होता है",Hindi,electricity,outage
+DEMO-00225,Water reaches Ward 16 with almost no pressure in the morning,English,water_supply,pressure
+DEMO-00226,Document verification me deri ho rahi hai Ward 3 me,Hinglish,document_delay,pending
+DEMO-00227,"Overflowing dustbins near Ward 19, collection missed again",English,garbage_collection,missed
+DEMO-00228,"Pipeline leakage in Ward 4, water wasted and no proper supply",English,water_supply,leak
+DEMO-00229,"Ward 18 me paani ki supply band hai, timing bhi fix nahi",Hinglish,water_supply,none
+DEMO-00230,"Ward 5 में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,water_supply,leak
+DEMO-00231,"Broken pipe leaking for days in Ward 5, tap water is muddy",English,water_supply,leak
+DEMO-00232,Ward 18 में नल में पानी की सप्लाई बंद है,Hindi,water_supply,none
+DEMO-00233,Ward 3 से जमा प्रमाण पत्र आवेदन 30 दिन से लंबित है,Hindi,document_delay,pending
+DEMO-00234,"Document verification delayed, no update on my application",English,document_delay,pending
+DEMO-00235,"Pipeline leakage in Ward 5, water wasted and no proper supply",English,water_supply,leak
+DEMO-00236,"Ward 5 में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,water_supply,leak
+DEMO-00237,Water pressure is extremely low in Ward 20,English,water_supply,pressure
+DEMO-00238,Ward 16 में नल में पानी का प्रेशर नहीं आता,Hindi,water_supply,pressure
+DEMO-00239,Kuda kai din se nahi uthaya gaya Ward 2 me,Hinglish,garbage_collection,missed
+DEMO-00240,"Overflowing dustbins near Ward 2, collection missed again",English,garbage_collection,missed
+DEMO-00241,"Pipeline leakage in Ward 4, water wasted and no proper supply",English,water_supply,leak
+DEMO-00242,"Ward 2 में कचरा गाड़ी नहीं आती, कचरा जमा है",Hindi,garbage_collection,missed
+DEMO-00243,"Ward 5 में पाइप फटा हुआ है, लीकेज से पानी बर्बाद हो रहा है",Hindi,water_supply,leak
+DEMO-00244,"Document verification delayed, no update on my application",English,document_delay,pending
+DEMO-00245,Document verification me deri ho rahi hai Ward 3 me,Hinglish,document_delay,pending
+DEMO-00246,"Income certificate not issued yet, application stuck",English,document_delay,pending
+DEMO-00247,"Ward 15 में बार-बार बिजली कट रही है, वोल्टेज कम-ज्यादा होता है",Hindi,electricity,outage
+DEMO-00248,"Ward 15 में बार-बार बिजली कट रही है, वोल्टेज कम-ज्यादा होता है",Hindi,electricity,outage
+DEMO-00249,"Ward 4 में पाइप फटा हुआ है, लीकेज से पानी बर्बाद हो रहा है",Hindi,water_supply,leak
+DEMO-00250,"Water not coming in Ward 18, supply timing is irregular",English,water_supply,none
+DEMO-00251,आय प्रमाण पत्र अभी तक जारी नहीं हुआ,Hindi,document_delay,pending
+DEMO-00252,"Income certificate not issued yet, application stuck",English,document_delay,pending
+DEMO-00253,"Overflowing dustbins near Ward 2, collection missed again",English,garbage_collection,missed
+DEMO-00254,"Pipeline leakage in Ward 4, water wasted and no proper supply",English,water_supply,leak
+DEMO-00255,"Ward 2 में कचरा गाड़ी नहीं आती, कचरा जमा है",Hindi,garbage_collection,missed
+DEMO-00256,Ward 20 me paani ka pressure bahut kam hai,Hinglish,water_supply,pressure
+DEMO-00257,Ward 20 me paani ka pressure bahut kam hai,Hinglish,water_supply,pressure
+DEMO-00258,"Certificate ka application 30 din se pending hai, update nahi mila",Hinglish,document_delay,pending
+DEMO-00259,"Transformer trip ho raha hai Ward 15 me, bijli nahi hai",Hinglish,electricity,outage
+DEMO-00260,"Ward 4 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00261,"Ward 5 में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,water_supply,leak
+DEMO-00262,"Water not coming in Ward 18, supply timing is irregular",English,water_supply,none
+DEMO-00263,Water pressure is extremely low in Ward 16,English,water_supply,pressure
+DEMO-00264,Garbage not collected in Ward 2 for several days,English,garbage_collection,missed
+DEMO-00265,"Streetlight not working in Ward 13, area is dark at night",English,streetlight,fuse
+DEMO-00266,"Ward 2 में कचरा गाड़ी नहीं आती, कचरा जमा है",Hindi,garbage_collection,missed
+DEMO-00267,"Broken pipe leaking for days in Ward 4, tap water is muddy",English,water_supply,leak
+DEMO-00268,"Certificate ka application 30 din se pending hai, update nahi mila",Hinglish,document_delay,pending
+DEMO-00269,"Document verification delayed, no update on my application",English,document_delay,pending
+DEMO-00270,No electricity in Ward 15 for hours daily,English,electricity,outage
+DEMO-00271,Ward 16 me paani ka pressure bahut kam hai,Hinglish,water_supply,pressure
+DEMO-00272,Ward 20 me paani ka pressure bahut kam hai,Hinglish,water_supply,pressure
+DEMO-00273,Ward 3 से जमा प्रमाण पत्र आवेदन 30 दिन से लंबित है,Hindi,document_delay,pending
+DEMO-00274,"Ward 4 में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,water_supply,leak
+DEMO-00275,"Document verification delayed, no update on my application",English,document_delay,pending
+DEMO-00276,"Overflowing dustbins near Ward 2, collection missed again",English,garbage_collection,missed
+DEMO-00277,Pipe leakage ki wajah se Ward 4 me paani nahi aa raha,Hinglish,water_supply,leak
+DEMO-00278,"Ward 20 में सड़क पर बड़े गड्ढे हैं, दोपहिया वाहनों के लिए खतरनाक",Hindi,road_damage,pothole
+DEMO-00279,Ward 3 से जमा प्रमाण पत्र आवेदन 30 दिन से लंबित है,Hindi,document_delay,pending
+DEMO-00280,"Ward 5 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00281,"Income certificate not issued yet, application stuck",English,document_delay,pending
+DEMO-00282,"Ward 2 में कचरा गाड़ी नहीं आती, कचरा जमा है",Hindi,garbage_collection,missed
+DEMO-00283,"Income certificate not issued yet, application stuck",English,document_delay,pending
+DEMO-00284,Kuda kai din se nahi uthaya gaya Ward 2 me,Hinglish,garbage_collection,missed
+DEMO-00285,Road damaged with potholes near Ward 20 after rain,English,road_damage,pothole
+DEMO-00286,"Ward 15 me bijli baar baar jaati hai, voltage fluctuation hai",Hinglish,electricity,outage
+DEMO-00287,"Ward 2 me kachra gadi nahi aa rahi, kachra jama hai",Hinglish,garbage_collection,missed
+DEMO-00288,Ward 3 से जमा प्रमाण पत्र आवेदन 30 दिन से लंबित है,Hindi,document_delay,pending
+DEMO-00289,"Overflowing dustbins near Ward 2, collection missed again",English,garbage_collection,missed
+DEMO-00290,Ward 18 में तीन दिन से पानी नहीं आ रहा,Hindi,water_supply,none
+DEMO-00291,"Ward 2 me kachra gadi nahi aa rahi, kachra jama hai",Hinglish,garbage_collection,missed
+DEMO-00292,"Ward 2 में कचरा गाड़ी नहीं आती, कचरा जमा है",Hindi,garbage_collection,missed
+DEMO-00293,"Ward 20 me road par bade gadde hain, accident ka darr hai",Hinglish,road_damage,pothole
+DEMO-00294,"Ward 20 में सड़क पर बड़े गड्ढे हैं, दोपहिया वाहनों के लिए खतरनाक",Hindi,road_damage,pothole
+DEMO-00295,Ward 16 में नल में पानी का प्रेशर नहीं आता,Hindi,water_supply,pressure
+DEMO-00296,"Ward 18 me paani ki supply band hai, timing bhi fix nahi",Hinglish,water_supply,none
+DEMO-00297,"Water not coming in Ward 18, supply timing is irregular",English,water_supply,none
+DEMO-00298,"Broken pipe leaking for days in Ward 5, tap water is muddy",English,water_supply,leak
+DEMO-00299,Kuda kai din se nahi uthaya gaya Ward 2 me,Hinglish,garbage_collection,missed
+DEMO-00300,"Ward 15 में बार-बार बिजली कट रही है, वोल्टेज कम-ज्यादा होता है",Hindi,electricity,outage
+DEMO-00301,Ward 20 में पानी का दबाव बहुत कम है,Hindi,water_supply,pressure
+DEMO-00302,"Ward 20 में सड़क पर बड़े गड्ढे हैं, दोपहिया वाहनों के लिए खतरनाक",Hindi,road_damage,pothole
+DEMO-00303,"Ward 5 में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,water_supply,leak
+DEMO-00304,"Pipeline leakage in Ward 5, water wasted and no proper supply",English,water_supply,leak
+DEMO-00305,Ward 2 में कई दिनों से कचरा नहीं उठाया गया,Hindi,garbage_collection,missed
+DEMO-00306,"Ward 2 में कचरा गाड़ी नहीं आती, कचरा जमा है",Hindi,garbage_collection,missed
+DEMO-00307,आय प्रमाण पत्र अभी तक जारी नहीं हुआ,Hindi,document_delay,pending
+DEMO-00308,"Overflowing dustbins near Ward 2, collection missed again",English,garbage_collection,missed
+DEMO-00309,"Streetlight not working in Ward 13, area is dark at night",English,streetlight,fuse
+DEMO-00310,Water pressure is extremely low in Ward 16,English,water_supply,pressure
+DEMO-00311,"Income certificate not issued yet, application stuck",English,document_delay,pending
+DEMO-00312,"Ward 15 में बार-बार बिजली कट रही है, वोल्टेज कम-ज्यादा होता है",Hindi,electricity,outage
+DEMO-00313,Water pressure is extremely low in Ward 16,English,water_supply,pressure
+DEMO-00314,"Drain blocked in Ward 3, sewage overflowing on the street",English,drainage,blocked
+DEMO-00315,"Income certificate not issued yet, application stuck",English,document_delay,pending
+DEMO-00316,Kuda kai din se nahi uthaya gaya Ward 2 me,Hinglish,garbage_collection,missed
+DEMO-00317,Ward 16 me paani ka pressure bahut kam hai,Hinglish,water_supply,pressure
+DEMO-00318,"Ward 5 में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,water_supply,leak
+DEMO-00319,"Water pipe leaking on the main road near Ward 4, supply is very weak",English,water_supply,leak
+DEMO-00320,Water reaches Ward 16 with almost no pressure in the morning,English,water_supply,pressure
+DEMO-00321,Water reaches Ward 16 with almost no pressure in the morning,English,water_supply,pressure
+DEMO-00322,"Broken road in Ward 20, repair patch came off again",English,road_damage,pothole
+DEMO-00323,"Ward 13 में बल्ब फ्यूज है, लाइट नहीं जल रही",Hindi,streetlight,fuse
+DEMO-00324,"Ward 15 me bijli baar baar jaati hai, voltage fluctuation hai",Hinglish,electricity,outage
+DEMO-00325,"Ward 20 में सड़क टूटी हुई है, गड्ढे भरे नहीं गए",Hindi,road_damage,pothole
+DEMO-00326,"Ward 20 में सड़क पर बड़े गड्ढे हैं, दोपहिया वाहनों के लिए खतरनाक",Hindi,road_damage,pothole
+DEMO-00327,"Ward 3 में नाली जाम है, गंदा पानी सड़क पर बह रहा है",Hindi,drainage,blocked
+DEMO-00328,Garbage not collected in Ward 2 for several days,English,garbage_collection,missed
+DEMO-00329,"Income certificate not issued yet, application stuck",English,document_delay,pending
+DEMO-00330,"Pipeline leakage in Ward 5, water wasted and no proper supply",English,water_supply,leak
+DEMO-00331,"Sadak tuti hui hai Ward 20 me, gadde dobara ban gaye",Hinglish,road_damage,pothole
+DEMO-00332,"Ward 13 me street light band hai, raat ko andhera rehta hai",Hinglish,streetlight,fuse
+DEMO-00333,Ward 16 me paani ka pressure bahut kam hai,Hinglish,water_supply,pressure
+DEMO-00334,Ward 2 में कई दिनों से कचरा नहीं उठाया गया,Hindi,garbage_collection,missed
+DEMO-00335,"Ward 20 में सड़क टूटी हुई है, गड्ढे भरे नहीं गए",Hindi,road_damage,pothole
+DEMO-00336,"Ward 3 में नाली जाम है, गंदा पानी सड़क पर बह रहा है",Hindi,drainage,blocked
+DEMO-00337,"Water pipe leaking on the main road near Ward 5, supply is very weak",English,water_supply,leak
+DEMO-00338,आय प्रमाण पत्र अभी तक जारी नहीं हुआ,Hindi,document_delay,pending
+DEMO-00339,"Sewer overflow ho raha hai Ward 3 me, safai ke baad bhi",Hinglish,drainage,blocked
+DEMO-00340,"Very low water pressure in Ward 16, tank does not fill",English,water_supply,pressure
+DEMO-00341,Ward 16 me paani ka pressure bahut kam hai,Hinglish,water_supply,pressure
+DEMO-00342,Ward 18 में तीन दिन से पानी नहीं आ रहा,Hindi,water_supply,none
+DEMO-00343,Ward 2 में कई दिनों से कचरा नहीं उठाया गया,Hindi,garbage_collection,missed
+DEMO-00344,"Ward 5 में पाइप फटा हुआ है, लीकेज से पानी बर्बाद हो रहा है",Hindi,water_supply,leak
+DEMO-00345,"Ward 5 में पाइप फटा हुआ है, लीकेज से पानी बर्बाद हो रहा है",Hindi,water_supply,leak
+DEMO-00346,Garbage not collected in Ward 2 for several days,English,garbage_collection,missed
+DEMO-00347,No tap water supply in Ward 3,English,water_supply,none
+DEMO-00348,Pipe leakage ki wajah se Ward 4 me paani nahi aa raha,Hinglish,water_supply,leak
+DEMO-00349,Transformer tripping repeatedly near Ward 15,English,electricity,outage
+DEMO-00350,Ward 2 में कई दिनों से कचरा नहीं उठाया गया,Hindi,garbage_collection,missed
+DEMO-00351,"Ward 20 में सड़क टूटी हुई है, गड्ढे भरे नहीं गए",Hindi,road_damage,pothole
+DEMO-00352,"Ward 4 में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,water_supply,leak
+DEMO-00353,Certificate application pending for over 30 days in Ward 3,English,document_delay,pending
+DEMO-00354,"Garbage van does not come to Ward 2, waste piling up",English,garbage_collection,missed
+DEMO-00355,"Garbage van does not come to Ward 2, waste piling up",English,garbage_collection,missed
+DEMO-00356,"Nal me pressure kam aata hai Ward 16 me, tanki nahi bharti",Hinglish,water_supply,pressure
+DEMO-00357,"Very low water pressure in Ward 20, tank does not fill",English,water_supply,pressure
+DEMO-00358,"Ward 13 me street light band hai, raat ko andhera rehta hai",Hinglish,streetlight,fuse
+DEMO-00359,"Ward 15 me bijli baar baar jaati hai, voltage fluctuation hai",Hinglish,electricity,outage
+DEMO-00360,"Ward 5 में पाइप फटा हुआ है, लीकेज से पानी बर्बाद हो रहा है",Hindi,water_supply,leak
+DEMO-00361,"Ward 5 में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,water_supply,leak
+DEMO-00362,"Garbage van does not come to Ward 2, waste piling up",English,garbage_collection,missed
+DEMO-00363,"Pipeline leakage in Ward 5, water wasted and no proper supply",English,water_supply,leak
+DEMO-00364,"Pipeline leakage in Ward 5, water wasted and no proper supply",English,water_supply,leak
+DEMO-00365,"Ward 2 में कचरा गाड़ी नहीं आती, कचरा जमा है",Hindi,garbage_collection,missed
+DEMO-00366,"Ward 20 में सड़क टूटी हुई है, गड्ढे भरे नहीं गए",Hindi,road_damage,pothole
+DEMO-00367,"Ward 3 me nali jam hai, ganda paani road par aa raha hai",Hinglish,drainage,blocked
+DEMO-00368,"Ward 5 में पाइप फटा हुआ है, लीकेज से पानी बर्बाद हो रहा है",Hindi,water_supply,leak
+DEMO-00369,Ward 15 में ट्रांसफार्मर बार बार ट्रिप हो रहा है,Hindi,electricity,outage
+DEMO-00370,"Drainage choked near Ward 3, dirty water on road",English,drainage,blocked
+DEMO-00371,"Garbage van does not come to Ward 2, waste piling up",English,garbage_collection,missed
+DEMO-00372,No electricity in Ward 15 for hours daily,English,electricity,outage
+DEMO-00373,No water supply in my area Ward 3 since three days,English,water_supply,none
+DEMO-00374,"Very low water pressure in Ward 20, tank does not fill",English,water_supply,pressure
+DEMO-00375,"Ward 5 में पाइप फटा हुआ है, लीकेज से पानी बर्बाद हो रहा है",Hindi,water_supply,leak
+DEMO-00376,"Broken pipe leaking for days in Ward 5, tap water is muddy",English,water_supply,leak
+DEMO-00377,Certificate application pending for over 30 days in Ward 3,English,document_delay,pending
+DEMO-00378,"Large potholes on the road in Ward 20, dangerous for two-wheelers",English,road_damage,pothole
+DEMO-00379,"Nal me pressure kam aata hai Ward 16 me, tanki nahi bharti",Hinglish,water_supply,pressure
+DEMO-00380,No tap water supply in Ward 3,English,water_supply,none
+DEMO-00381,"Ward 3 में नाली जाम है, गंदा पानी सड़क पर बह रहा है",Hindi,drainage,blocked
+DEMO-00382,"Ward 5 me paani ki supply band hai, timing bhi fix nahi",Hinglish,water_supply,none
+DEMO-00383,"Pipeline leakage in Ward 5, water wasted and no proper supply",English,water_supply,leak
+DEMO-00384,"Pipeline leakage in Ward 5, water wasted and no proper supply",English,water_supply,leak
+DEMO-00385,"Sadak tuti hui hai Ward 20 me, gadde dobara ban gaye",Hinglish,road_damage,pothole
+DEMO-00386,Sewer line overflow in Ward 3 again after cleaning,English,drainage,blocked
+DEMO-00387,Ward 2 में कई दिनों से कचरा नहीं उठाया गया,Hindi,garbage_collection,missed
+DEMO-00388,"Water not coming in Ward 18, supply timing is irregular",English,water_supply,none
+DEMO-00389,"Ward 13 में स्ट्रीट लाइट बंद है, रात में अंधेरा रहता है",Hindi,streetlight,fuse
+DEMO-00390,Pipe leakage ki wajah se Ward 4 me paani nahi aa raha,Hinglish,water_supply,leak
+DEMO-00391,Road damaged with potholes near Ward 20 after rain,English,road_damage,pothole
+DEMO-00392,"Ward 5 me paani ki supply band hai, timing bhi fix nahi",Hinglish,water_supply,none
+DEMO-00393,"Broken road in Ward 20, repair patch came off again",English,road_damage,pothole
+DEMO-00394,"Document verification delayed, no update on my application",English,document_delay,pending
+DEMO-00395,Document verification me deri ho rahi hai Ward 3 me,Hinglish,document_delay,pending
+DEMO-00396,"Garbage van does not come to Ward 2, waste piling up",English,garbage_collection,missed
+DEMO-00397,"Sewer overflow ho raha hai Ward 3 me, safai ke baad bhi",Hinglish,drainage,blocked
+DEMO-00398,"Ward 15 में बार-बार बिजली कट रही है, वोल्टेज कम-ज्यादा होता है",Hindi,electricity,outage
+DEMO-00399,"Ward 3 me paani ki supply band hai, timing bhi fix nahi",Hinglish,water_supply,none
+DEMO-00400,"Ward 5 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00401,"Document verification delayed, no update on my application",English,document_delay,pending
+DEMO-00402,No water supply in my area Ward 3 since three days,English,water_supply,none
+DEMO-00403,"Overflowing dustbins near Ward 2, collection missed again",English,garbage_collection,missed
+DEMO-00404,Pipe leakage ki wajah se Ward 5 me paani nahi aa raha,Hinglish,water_supply,leak
+DEMO-00405,"Sewer overflow ho raha hai Ward 3 me, safai ke baad bhi",Hinglish,drainage,blocked
+DEMO-00406,"Ward 2 me kachra gadi nahi aa rahi, kachra jama hai",Hinglish,garbage_collection,missed
+DEMO-00407,Ward 2 में कई दिनों से कचरा नहीं उठाया गया,Hindi,garbage_collection,missed
+DEMO-00408,"Ward 3 me paani ki supply band hai, timing bhi fix nahi",Hinglish,water_supply,none
+DEMO-00409,"Ward 5 me paani ki supply band hai, timing bhi fix nahi",Hinglish,water_supply,none
+DEMO-00410,"Garbage van does not come to Ward 2, waste piling up",English,garbage_collection,missed
+DEMO-00411,"Large potholes on the road in Ward 20, dangerous for two-wheelers",English,road_damage,pothole
+DEMO-00412,Ward 18 में नल में पानी की सप्लाई बंद है,Hindi,water_supply,none
+DEMO-00413,"Ward 3 me paani ki supply band hai, timing bhi fix nahi",Hinglish,water_supply,none
+DEMO-00414,"Large potholes on the road in Ward 20, dangerous for two-wheelers",English,road_damage,pothole
+DEMO-00415,No tap water supply in Ward 3,English,water_supply,none
+DEMO-00416,Ward 16 me paani ka pressure bahut kam hai,Hinglish,water_supply,pressure
+DEMO-00417,"Ward 2 me kachra gadi nahi aa rahi, kachra jama hai",Hinglish,garbage_collection,missed
+DEMO-00418,"Ward 20 में सड़क टूटी हुई है, गड्ढे भरे नहीं गए",Hindi,road_damage,pothole
+DEMO-00419,Ward 3 में सीवर ओवरफ्लो हो रहा है,Hindi,drainage,blocked
+DEMO-00420,"Ward 4 में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,water_supply,leak
+DEMO-00421,"Ward 5 me paani ki supply band hai, timing bhi fix nahi",Hinglish,water_supply,none
+DEMO-00422,Garbage not collected in Ward 2 for several days,English,garbage_collection,missed
+DEMO-00423,"Garbage van does not come to Ward 2, waste piling up",English,garbage_collection,missed
+DEMO-00424,No water supply in my area Ward 18 since three days,English,water_supply,none
+DEMO-00425,Paani nahi aa raha Ward 3 me teen din se,Hinglish,water_supply,none
+DEMO-00426,Sewer line overflow in Ward 3 again after cleaning,English,drainage,blocked
+DEMO-00427,"Very low water pressure in Ward 16, tank does not fill",English,water_supply,pressure
+DEMO-00428,Ward 2 में कई दिनों से कचरा नहीं उठाया गया,Hindi,garbage_collection,missed
+DEMO-00429,"Ward 2 में कचरा गाड़ी नहीं आती, कचरा जमा है",Hindi,garbage_collection,missed
+DEMO-00430,"Ward 2 में कचरा गाड़ी नहीं आती, कचरा जमा है",Hindi,garbage_collection,missed
+DEMO-00431,Ward 3 में तीन दिन से पानी नहीं आ रहा,Hindi,water_supply,none
+DEMO-00432,"Water pipe leaking on the main road near Ward 5, supply is very weak",English,water_supply,leak
+DEMO-00433,आय प्रमाण पत्र अभी तक जारी नहीं हुआ,Hindi,document_delay,pending
+DEMO-00434,"Broken road in Ward 20, repair patch came off again",English,road_damage,pothole
+DEMO-00435,No tap water supply in Ward 3,English,water_supply,none
+DEMO-00436,Sewer line overflow in Ward 3 again after cleaning,English,drainage,blocked
+DEMO-00437,"Ward 2 me kachra gadi nahi aa rahi, kachra jama hai",Hinglish,garbage_collection,missed
+DEMO-00438,"Ward 4 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00439,Ward 5 में तीन दिन से पानी नहीं आ रहा,Hindi,water_supply,none
+DEMO-00440,Garbage not collected in Ward 2 for several days,English,garbage_collection,missed
+DEMO-00441,Ward 16 में पानी का दबाव बहुत कम है,Hindi,water_supply,pressure
+DEMO-00442,"Ward 20 में सड़क टूटी हुई है, गड्ढे भरे नहीं गए",Hindi,road_damage,pothole
+DEMO-00443,"Water pipe leaking on the main road near Ward 4, supply is very weak",English,water_supply,leak
+DEMO-00444,"Broken pipe leaking for days in Ward 5, tap water is muddy",English,water_supply,leak
+DEMO-00445,Pipe leakage ki wajah se Ward 4 me paani nahi aa raha,Hinglish,water_supply,leak
+DEMO-00446,"Sewer overflow ho raha hai Ward 3 me, safai ke baad bhi",Hinglish,drainage,blocked
+DEMO-00447,Transformer tripping repeatedly near Ward 15,English,electricity,outage
+DEMO-00448,"Water pipe leaking on the main road near Ward 5, supply is very weak",English,water_supply,leak
+DEMO-00449,"Ward 3 में नाली जाम है, गंदा पानी सड़क पर बह रहा है",Hindi,drainage,blocked
+DEMO-00450,"Water pipe leaking on the main road near Ward 5, supply is very weak",English,water_supply,leak
+DEMO-00451,"Broken road in Ward 20, repair patch came off again",English,road_damage,pothole
+DEMO-00452,"Garbage van does not come to Ward 2, waste piling up",English,garbage_collection,missed
+DEMO-00453,Kuda kai din se nahi uthaya gaya Ward 2 me,Hinglish,garbage_collection,missed
+DEMO-00454,Kuda kai din se nahi uthaya gaya Ward 2 me,Hinglish,garbage_collection,missed
+DEMO-00455,Road damaged with potholes near Ward 20 after rain,English,road_damage,pothole
+DEMO-00456,"Sewer overflow ho raha hai Ward 3 me, safai ke baad bhi",Hinglish,drainage,blocked
+DEMO-00457,Transformer tripping repeatedly near Ward 15,English,electricity,outage
+DEMO-00458,"Ward 20 में सड़क टूटी हुई है, गड्ढे भरे नहीं गए",Hindi,road_damage,pothole
+DEMO-00459,Ward 3 में नल में पानी की सप्लाई बंद है,Hindi,water_supply,none
+DEMO-00460,Kuda kai din se nahi uthaya gaya Ward 2 me,Hinglish,garbage_collection,missed
+DEMO-00461,Ward 18 में नल में पानी की सप्लाई बंद है,Hindi,water_supply,none
+DEMO-00462,Ward 2 में कई दिनों से कचरा नहीं उठाया गया,Hindi,garbage_collection,missed
+DEMO-00463,Transformer tripping repeatedly near Ward 15,English,electricity,outage
+DEMO-00464,Ward 20 me paani ka pressure bahut kam hai,Hinglish,water_supply,pressure
+DEMO-00465,"Ward 20 में सड़क पर बड़े गड्ढे हैं, दोपहिया वाहनों के लिए खतरनाक",Hindi,road_damage,pothole
+DEMO-00466,"Ward 5 में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,water_supply,leak
+DEMO-00467,"Water not coming in Ward 18, supply timing is irregular",English,water_supply,none
+DEMO-00468,"Water not coming in Ward 3, supply timing is irregular",English,water_supply,none
+DEMO-00469,Kuda kai din se nahi uthaya gaya Ward 2 me,Hinglish,garbage_collection,missed
+DEMO-00470,Kuda kai din se nahi uthaya gaya Ward 2 me,Hinglish,garbage_collection,missed
+DEMO-00471,"Overflowing dustbins near Ward 2, collection missed again",English,garbage_collection,missed
+DEMO-00472,"Ward 15 में बार-बार बिजली कट रही है, वोल्टेज कम-ज्यादा होता है",Hindi,electricity,outage
+DEMO-00473,Garbage not collected in Ward 2 for several days,English,garbage_collection,missed
+DEMO-00474,"Garbage van does not come to Ward 2, waste piling up",English,garbage_collection,missed
+DEMO-00475,No tap water supply in Ward 3,English,water_supply,none
+DEMO-00476,Paani nahi aa raha Ward 18 me teen din se,Hinglish,water_supply,none
+DEMO-00477,Road damaged with potholes near Ward 20 after rain,English,road_damage,pothole
+DEMO-00478,"Ward 18 me paani ki supply band hai, timing bhi fix nahi",Hinglish,water_supply,none
+DEMO-00479,"Ward 3 me paani ki supply band hai, timing bhi fix nahi",Hinglish,water_supply,none
+DEMO-00480,"Ward 5 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00481,"Water not coming in Ward 3, supply timing is irregular",English,water_supply,none
+DEMO-00482,आय प्रमाण पत्र अभी तक जारी नहीं हुआ,Hindi,document_delay,pending
+DEMO-00483,Paani nahi aa raha Ward 5 me teen din se,Hinglish,water_supply,none
+DEMO-00484,Transformer tripping repeatedly near Ward 15,English,electricity,outage
+DEMO-00485,"Drain blocked in Ward 3, sewage overflowing on the street",English,drainage,blocked
+DEMO-00486,"Ward 20 में सड़क पर बड़े गड्ढे हैं, दोपहिया वाहनों के लिए खतरनाक",Hindi,road_damage,pothole
+DEMO-00487,"Garbage van does not come to Ward 2, waste piling up",English,garbage_collection,missed
+DEMO-00488,Road damaged with potholes near Ward 20 after rain,English,road_damage,pothole
+DEMO-00489,Ward 15 में ट्रांसफार्मर बार बार ट्रिप हो रहा है,Hindi,electricity,outage
+DEMO-00490,"Ward 2 में कचरा गाड़ी नहीं आती, कचरा जमा है",Hindi,garbage_collection,missed
+DEMO-00491,Ward 3 में सीवर ओवरफ्लो हो रहा है,Hindi,drainage,blocked
+DEMO-00492,"Drainage choked near Ward 3, dirty water on road",English,drainage,blocked
+DEMO-00493,"Income certificate not issued yet, application stuck",English,document_delay,pending
+DEMO-00494,"Broken road in Ward 20, repair patch came off again",English,road_damage,pothole
+DEMO-00495,"Drain blocked in Ward 3, sewage overflowing on the street",English,drainage,blocked
+DEMO-00496,No water supply in my area Ward 18 since three days,English,water_supply,none
+DEMO-00497,Paani nahi aa raha Ward 3 me teen din se,Hinglish,water_supply,none
+DEMO-00498,"Ward 3 me paani ki supply band hai, timing bhi fix nahi",Hinglish,water_supply,none
+DEMO-00499,Road damaged with potholes near Ward 20 after rain,English,road_damage,pothole
+DEMO-00500,Ward 18 में तीन दिन से पानी नहीं आ रहा,Hindi,water_supply,none
+DEMO-00501,"Ward 2 me kachra gadi nahi aa rahi, kachra jama hai",Hinglish,garbage_collection,missed
+DEMO-00502,Ward 3 से जमा प्रमाण पत्र आवेदन 30 दिन से लंबित है,Hindi,document_delay,pending
+DEMO-00503,"Ward 5 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00504,"Water not coming in Ward 18, supply timing is irregular",English,water_supply,none
+DEMO-00505,"Water not coming in Ward 3, supply timing is irregular",English,water_supply,none
+DEMO-00506,"Water not coming in Ward 5, supply timing is irregular",English,water_supply,none
+DEMO-00507,आय प्रमाण पत्र अभी तक जारी नहीं हुआ,Hindi,document_delay,pending
+DEMO-00508,Kuda kai din se nahi uthaya gaya Ward 2 me,Hinglish,garbage_collection,missed
+DEMO-00509,Ward 2 में कई दिनों से कचरा नहीं उठाया गया,Hindi,garbage_collection,missed
+DEMO-00510,"Water not coming in Ward 3, supply timing is irregular",English,water_supply,none
+DEMO-00511,"Document verification delayed, no update on my application",English,document_delay,pending
+DEMO-00512,No electricity in Ward 15 for hours daily,English,electricity,outage
+DEMO-00513,No tap water supply in Ward 5,English,water_supply,none
+DEMO-00514,No water supply in my area Ward 18 since three days,English,water_supply,none
+DEMO-00515,Pipe leakage ki wajah se Ward 5 me paani nahi aa raha,Hinglish,water_supply,leak
+DEMO-00516,Paani nahi aa raha Ward 3 me teen din se,Hinglish,water_supply,none
+DEMO-00517,"Ward 3 me nali jam hai, ganda paani road par aa raha hai",Hinglish,drainage,blocked
+DEMO-00518,No tap water supply in Ward 18,English,water_supply,none
+DEMO-00519,No water supply in my area Ward 3 since three days,English,water_supply,none
+DEMO-00520,Sewer line overflow in Ward 3 again after cleaning,English,drainage,blocked
+DEMO-00521,"Ward 15 me bijli baar baar jaati hai, voltage fluctuation hai",Hinglish,electricity,outage
+DEMO-00522,Ward 18 में तीन दिन से पानी नहीं आ रहा,Hindi,water_supply,none
+DEMO-00523,"Ward 3 me paani ki supply band hai, timing bhi fix nahi",Hinglish,water_supply,none
+DEMO-00524,Document verification me deri ho rahi hai Ward 3 me,Hinglish,document_delay,pending
+DEMO-00525,Paani nahi aa raha Ward 18 me teen din se,Hinglish,water_supply,none
+DEMO-00526,Pipe leakage ki wajah se Ward 5 me paani nahi aa raha,Hinglish,water_supply,leak
+DEMO-00527,Ward 3 में नल में पानी की सप्लाई बंद है,Hindi,water_supply,none
+DEMO-00528,"Certificate ka application 30 din se pending hai, update nahi mila",Hinglish,document_delay,pending
+DEMO-00529,Kuda kai din se nahi uthaya gaya Ward 2 me,Hinglish,garbage_collection,missed
+DEMO-00530,Ward 2 में कई दिनों से कचरा नहीं उठाया गया,Hindi,garbage_collection,missed
+DEMO-00531,"Water not coming in Ward 3, supply timing is irregular",English,water_supply,none
+DEMO-00532,"Income certificate not issued yet, application stuck",English,document_delay,pending
+DEMO-00533,Ward 5 में नल में पानी की सप्लाई बंद है,Hindi,water_supply,none
+DEMO-00534,No electricity in Ward 15 for hours daily,English,electricity,outage
+DEMO-00535,No electricity in Ward 15 for hours daily,English,electricity,outage
+DEMO-00536,"Pipeline leakage in Ward 5, water wasted and no proper supply",English,water_supply,leak
+DEMO-00537,"Ward 3 me paani ki supply band hai, timing bhi fix nahi",Hinglish,water_supply,none
+DEMO-00538,Ward 3 में तीन दिन से पानी नहीं आ रहा,Hindi,water_supply,none
+DEMO-00539,Ward 3 में नल में पानी की सप्लाई बंद है,Hindi,water_supply,none
+DEMO-00540,Ward 3 में नल में पानी की सप्लाई बंद है,Hindi,water_supply,none
+DEMO-00541,Ward 18 में नल में पानी की सप्लाई बंद है,Hindi,water_supply,none
+DEMO-00542,"Water not coming in Ward 5, supply timing is irregular",English,water_supply,none
+DEMO-00543,Transformer tripping repeatedly near Ward 15,English,electricity,outage
+DEMO-00544,Ward 2 में कई दिनों से कचरा नहीं उठाया गया,Hindi,garbage_collection,missed
+DEMO-00545,"Ward 5 me paani ki supply band hai, timing bhi fix nahi",Hinglish,water_supply,none
+DEMO-00546,"Certificate ka application 30 din se pending hai, update nahi mila",Hinglish,document_delay,pending
+DEMO-00547,Pipe leakage ki wajah se Ward 5 me paani nahi aa raha,Hinglish,water_supply,leak
+DEMO-00548,"Transformer trip ho raha hai Ward 15 me, bijli nahi hai",Hinglish,electricity,outage
+DEMO-00549,"Ward 18 me paani ki supply band hai, timing bhi fix nahi",Hinglish,water_supply,none
+DEMO-00550,"Ward 5 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00551,"Overflowing dustbins near Ward 2, collection missed again",English,garbage_collection,missed
+DEMO-00552,Paani nahi aa raha Ward 18 me teen din se,Hinglish,water_supply,none
+DEMO-00553,Pipe leakage ki wajah se Ward 5 me paani nahi aa raha,Hinglish,water_supply,leak
+DEMO-00554,"Transformer trip ho raha hai Ward 15 me, bijli nahi hai",Hinglish,electricity,outage
+DEMO-00555,"Ward 3 me nali jam hai, ganda paani road par aa raha hai",Hinglish,drainage,blocked
+DEMO-00556,"Water not coming in Ward 3, supply timing is irregular",English,water_supply,none
+DEMO-00557,"Frequent power cuts in Ward 15, voltage fluctuation damages appliances",English,electricity,outage
+DEMO-00558,"Overflowing dustbins near Ward 2, collection missed again",English,garbage_collection,missed
+DEMO-00559,Ward 3 से जमा प्रमाण पत्र आवेदन 30 दिन से लंबित है,Hindi,document_delay,pending
+DEMO-00560,No electricity in Ward 15 for hours daily,English,electricity,outage
+DEMO-00561,Paani nahi aa raha Ward 3 me teen din se,Hinglish,water_supply,none
+DEMO-00562,"Ward 5 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00563,Paani nahi aa raha Ward 18 me teen din se,Hinglish,water_supply,none
+DEMO-00564,Paani nahi aa raha Ward 3 me teen din se,Hinglish,water_supply,none
+DEMO-00565,"Sadak tuti hui hai Ward 20 me, gadde dobara ban gaye",Hinglish,road_damage,pothole
+DEMO-00566,Ward 18 में तीन दिन से पानी नहीं आ रहा,Hindi,water_supply,none
+DEMO-00567,Ward 3 में तीन दिन से पानी नहीं आ रहा,Hindi,water_supply,none
+DEMO-00568,"Ward 5 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00569,No water supply in my area Ward 5 since three days,English,water_supply,none
+DEMO-00570,"Ward 20 में सड़क टूटी हुई है, गड्ढे भरे नहीं गए",Hindi,road_damage,pothole
+DEMO-00571,"Water not coming in Ward 3, supply timing is irregular",English,water_supply,none
+DEMO-00572,No water supply in my area Ward 5 since three days,English,water_supply,none
+DEMO-00573,Paani nahi aa raha Ward 5 me teen din se,Hinglish,water_supply,none
+DEMO-00574,"Ward 18 me paani ki supply band hai, timing bhi fix nahi",Hinglish,water_supply,none
+DEMO-00575,"Ward 5 में पाइप फटा हुआ है, लीकेज से पानी बर्बाद हो रहा है",Hindi,water_supply,leak
+DEMO-00576,Paani nahi aa raha Ward 18 me teen din se,Hinglish,water_supply,none
+DEMO-00577,"Sewer overflow ho raha hai Ward 3 me, safai ke baad bhi",Hinglish,drainage,blocked
+DEMO-00578,"Ward 5 me paani ki supply band hai, timing bhi fix nahi",Hinglish,water_supply,none
+DEMO-00579,No tap water supply in Ward 18,English,water_supply,none
+DEMO-00580,Paani nahi aa raha Ward 3 me teen din se,Hinglish,water_supply,none
+DEMO-00581,"Sadak tuti hui hai Ward 20 me, gadde dobara ban gaye",Hinglish,road_damage,pothole
+DEMO-00582,"Sadak tuti hui hai Ward 20 me, gadde dobara ban gaye",Hinglish,road_damage,pothole
+DEMO-00583,"Ward 15 में बार-बार बिजली कट रही है, वोल्टेज कम-ज्यादा होता है",Hindi,electricity,outage
+DEMO-00584,"Water not coming in Ward 3, supply timing is irregular",English,water_supply,none
+DEMO-00585,"Broken road in Ward 20, repair patch came off again",English,road_damage,pothole
+DEMO-00586,No tap water supply in Ward 3,English,water_supply,none
+DEMO-00587,"Ward 5 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00588,"Water pipe leaking on the main road near Ward 5, supply is very weak",English,water_supply,leak
+DEMO-00589,No electricity in Ward 15 for hours daily,English,electricity,outage
+DEMO-00590,Ward 15 में ट्रांसफार्मर बार बार ट्रिप हो रहा है,Hindi,electricity,outage
+DEMO-00591,"Ward 20 me road par bade gadde hain, accident ka darr hai",Hinglish,road_damage,pothole
+DEMO-00592,"Ward 5 में पाइप फटा हुआ है, लीकेज से पानी बर्बाद हो रहा है",Hindi,water_supply,leak
+DEMO-00593,Road damaged with potholes near Ward 20 after rain,English,road_damage,pothole
+DEMO-00594,Ward 5 में नल में पानी की सप्लाई बंद है,Hindi,water_supply,none
+DEMO-00595,Ward 15 में ट्रांसफार्मर बार बार ट्रिप हो रहा है,Hindi,electricity,outage
+DEMO-00596,"Broken road in Ward 20, repair patch came off again",English,road_damage,pothole
+DEMO-00597,"Drainage choked near Ward 3, dirty water on road",English,drainage,blocked
+DEMO-00598,No tap water supply in Ward 3,English,water_supply,none
+DEMO-00599,No water supply in my area Ward 18 since three days,English,water_supply,none
+DEMO-00600,"Water not coming in Ward 3, supply timing is irregular",English,water_supply,none
+DEMO-00601,No water supply in my area Ward 3 since three days,English,water_supply,none
+DEMO-00602,"Ward 15 में बार-बार बिजली कट रही है, वोल्टेज कम-ज्यादा होता है",Hindi,electricity,outage
+DEMO-00603,"Ward 3 me nali jam hai, ganda paani road par aa raha hai",Hinglish,drainage,blocked
+DEMO-00604,Ward 3 में सीवर ओवरफ्लो हो रहा है,Hindi,drainage,blocked
+DEMO-00605,"Water not coming in Ward 3, supply timing is irregular",English,water_supply,none
+DEMO-00606,"Pipeline leakage in Ward 5, water wasted and no proper supply",English,water_supply,leak
+DEMO-00607,Ward 5 में नल में पानी की सप्लाई बंद है,Hindi,water_supply,none
+DEMO-00608,"Frequent power cuts in Ward 15, voltage fluctuation damages appliances",English,electricity,outage
+DEMO-00609,Pipe leakage ki wajah se Ward 5 me paani nahi aa raha,Hinglish,water_supply,leak
+DEMO-00610,"Ward 15 me bijli baar baar jaati hai, voltage fluctuation hai",Hinglish,electricity,outage
+DEMO-00611,"Water not coming in Ward 3, supply timing is irregular",English,water_supply,none
+DEMO-00612,"Frequent power cuts in Ward 15, voltage fluctuation damages appliances",English,electricity,outage
+DEMO-00613,"Large potholes on the road in Ward 20, dangerous for two-wheelers",English,road_damage,pothole
+DEMO-00614,No tap water supply in Ward 18,English,water_supply,none
+DEMO-00615,"Pipeline leakage in Ward 5, water wasted and no proper supply",English,water_supply,leak
+DEMO-00616,"Certificate ka application 30 din se pending hai, update nahi mila",Hinglish,document_delay,pending
+DEMO-00617,"Sadak tuti hui hai Ward 20 me, gadde dobara ban gaye",Hinglish,road_damage,pothole
+DEMO-00618,"Ward 15 me bijli baar baar jaati hai, voltage fluctuation hai",Hinglish,electricity,outage
+DEMO-00619,"Water pipe leaking on the main road near Ward 5, supply is very weak",English,water_supply,leak
+DEMO-00620,"Ward 15 me bijli baar baar jaati hai, voltage fluctuation hai",Hinglish,electricity,outage
+DEMO-00621,"Ward 5 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00622,"Certificate ka application 30 din se pending hai, update nahi mila",Hinglish,document_delay,pending
+DEMO-00623,Document verification me deri ho rahi hai Ward 3 me,Hinglish,document_delay,pending
+DEMO-00624,"Pipeline leakage in Ward 5, water wasted and no proper supply",English,water_supply,leak
+DEMO-00625,"Ward 20 में सड़क टूटी हुई है, गड्ढे भरे नहीं गए",Hindi,road_damage,pothole
+DEMO-00626,No tap water supply in Ward 5,English,water_supply,none
+DEMO-00627,"Ward 20 me road par bade gadde hain, accident ka darr hai",Hinglish,road_damage,pothole
+DEMO-00628,Ward 3 में तीन दिन से पानी नहीं आ रहा,Hindi,water_supply,none
+DEMO-00629,"Water not coming in Ward 18, supply timing is irregular",English,water_supply,none
+DEMO-00630,Paani nahi aa raha Ward 5 me teen din se,Hinglish,water_supply,none
+DEMO-00631,"Ward 20 में सड़क टूटी हुई है, गड्ढे भरे नहीं गए",Hindi,road_damage,pothole
+DEMO-00632,"Ward 5 में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,water_supply,leak
+DEMO-00633,"Sadak tuti hui hai Ward 20 me, gadde dobara ban gaye",Hinglish,road_damage,pothole
+DEMO-00634,"Ward 5 में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,water_supply,leak
+DEMO-00635,"Water not coming in Ward 3, supply timing is irregular",English,water_supply,none
+DEMO-00636,"Large potholes on the road in Ward 20, dangerous for two-wheelers",English,road_damage,pothole
+DEMO-00637,Pipe leakage ki wajah se Ward 5 me paani nahi aa raha,Hinglish,water_supply,leak
+DEMO-00638,"Sadak tuti hui hai Ward 20 me, gadde dobara ban gaye",Hinglish,road_damage,pothole
+DEMO-00639,Ward 5 में तीन दिन से पानी नहीं आ रहा,Hindi,water_supply,none
+DEMO-00640,"Water not coming in Ward 18, supply timing is irregular",English,water_supply,none
+DEMO-00641,"Ward 5 me paani ki supply band hai, timing bhi fix nahi",Hinglish,water_supply,none
+DEMO-00642,"Broken road in Ward 20, repair patch came off again",English,road_damage,pothole
+DEMO-00643,"Pipeline leakage in Ward 5, water wasted and no proper supply",English,water_supply,leak
+DEMO-00644,"Ward 5 में पाइपलाइन लीक हो रही है, पानी की सप्लाई बहुत कम है",Hindi,water_supply,leak
+DEMO-00645,Pipe leakage ki wajah se Ward 5 me paani nahi aa raha,Hinglish,water_supply,leak
+DEMO-00646,No water supply in my area Ward 5 since three days,English,water_supply,none
+DEMO-00647,Pipe leakage ki wajah se Ward 5 me paani nahi aa raha,Hinglish,water_supply,leak
+DEMO-00648,"Sadak tuti hui hai Ward 20 me, gadde dobara ban gaye",Hinglish,road_damage,pothole
+DEMO-00649,"Pipeline leakage in Ward 5, water wasted and no proper supply",English,water_supply,leak
+DEMO-00650,"Sadak tuti hui hai Ward 20 me, gadde dobara ban gaye",Hinglish,road_damage,pothole
+DEMO-00651,Ward 15 में ट्रांसफार्मर बार बार ट्रिप हो रहा है,Hindi,electricity,outage
+DEMO-00652,"Ward 3 में नाली जाम है, गंदा पानी सड़क पर बह रहा है",Hindi,drainage,blocked
+DEMO-00653,Pipe leakage ki wajah se Ward 5 me paani nahi aa raha,Hinglish,water_supply,leak
+DEMO-00654,"Sadak tuti hui hai Ward 20 me, gadde dobara ban gaye",Hinglish,road_damage,pothole
+DEMO-00655,"Ward 5 me pipeline leak ho rahi hai, paani ki supply kam hai",Hinglish,water_supply,leak
+DEMO-00656,Ward 5 में नल में पानी की सप्लाई बंद है,Hindi,water_supply,none
+DEMO-00657,"Ward 5 me paani ki supply band hai, timing bhi fix nahi",Hinglish,water_supply,none
+DEMO-00658,Ward 5 में नल में पानी की सप्लाई बंद है,Hindi,water_supply,none
+DEMO-00659,"Drain blocked in Ward 3, sewage overflowing on the street",English,drainage,blocked
+DEMO-00660,"Pipeline leakage in Ward 5, water wasted and no proper supply",English,water_supply,leak
+DEMO-00661,"Ward 15 me bijli baar baar jaati hai, voltage fluctuation hai",Hinglish,electricity,outage
+DEMO-00662,"Ward 5 में पाइप फटा हुआ है, लीकेज से पानी बर्बाद हो रहा है",Hindi,water_supply,leak
+DEMO-00663,"Ward 20 me road par bade gadde hain, accident ka darr hai",Hinglish,road_damage,pothole
+DEMO-00664,"Ward 20 में सड़क टूटी हुई है, गड्ढे भरे नहीं गए",Hindi,road_damage,pothole
+DEMO-00665,"Ward 20 me road par bade gadde hain, accident ka darr hai",Hinglish,road_damage,pothole
+DEMO-00666,"Ward 20 में सड़क पर बड़े गड्ढे हैं, दोपहिया वाहनों के लिए खतरनाक",Hindi,road_damage,pothole
+DEMO-00667,"Water pipe leaking on the main road near Ward 5, supply is very weak",English,water_supply,leak
+DEMO-00668,"Sadak tuti hui hai Ward 20 me, gadde dobara ban gaye",Hinglish,road_damage,pothole
+DEMO-00669,Ward 15 में ट्रांसफार्मर बार बार ट्रिप हो रहा है,Hindi,electricity,outage
+DEMO-00670,"Pipeline leakage in Ward 5, water wasted and no proper supply",English,water_supply,leak
+DEMO-00671,Sewer line overflow in Ward 3 again after cleaning,English,drainage,blocked
+DEMO-00672,"Ward 3 me nali jam hai, ganda paani road par aa raha hai",Hinglish,drainage,blocked
+DEMO-00673,"Ward 20 में सड़क टूटी हुई है, गड्ढे भरे नहीं गए",Hindi,road_damage,pothole
+DEMO-00674,"Ward 5 me paani ki supply band hai, timing bhi fix nahi",Hinglish,water_supply,none
+DEMO-00675,"Water not coming in Ward 5, supply timing is irregular",English,water_supply,none
+DEMO-00676,"Large potholes on the road in Ward 20, dangerous for two-wheelers",English,road_damage,pothole
+DEMO-00677,"Broken pipe leaking for days in Ward 5, tap water is muddy",English,water_supply,leak
+DEMO-00678,"Large potholes on the road in Ward 20, dangerous for two-wheelers",English,road_damage,pothole
+DEMO-00679,No tap water supply in Ward 5,English,water_supply,none
+DEMO-00680,"Ward 20 me road par bade gadde hain, accident ka darr hai",Hinglish,road_damage,pothole
+DEMO-00681,"Ward 20 में सड़क पर बड़े गड्ढे हैं, दोपहिया वाहनों के लिए खतरनाक",Hindi,road_damage,pothole
+DEMO-00682,"Broken road in Ward 20, repair patch came off again",English,road_damage,pothole
+DEMO-00683,"Water pipe leaking on the main road near Ward 5, supply is very weak",English,water_supply,leak
+DEMO-00684,"Ward 5 me paani ki supply band hai, timing bhi fix nahi",Hinglish,water_supply,none
+DEMO-00685,No water supply in my area Ward 5 since three days,English,water_supply,none
+DEMO-00686,"Water not coming in Ward 5, supply timing is irregular",English,water_supply,none
