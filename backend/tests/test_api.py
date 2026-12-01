@@ -46,6 +46,13 @@ def test_health(client):
     assert client.get("/health").json()["status"] == "ok"
 
 
+def test_api_root(client):
+    response = client.get("/")
+    assert response.status_code == 200
+    assert response.json()["docs"] == "/docs"
+    assert response.json()["health"] == "/health"
+
+
 def test_api_requires_authentication(client):
     test_user = app.dependency_overrides.pop(require_current_user)
     try:

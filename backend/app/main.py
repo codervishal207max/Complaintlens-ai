@@ -36,6 +36,11 @@ def health():
             "disclaimer": DISCLAIMER}
 
 
+@app.get("/", tags=["health"])
+def api_root():
+    return {"message": f"{s.app_name} API is running", "docs": "/docs", "health": "/health"}
+
+
 @app.exception_handler(Exception)
 async def unhandled(_: Request, exc: Exception):
     log.exception("Unhandled error")

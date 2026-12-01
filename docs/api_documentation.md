@@ -2,7 +2,8 @@
 
 | Method | Path | Purpose |
 |---|---|---|
-| GET | /health (root) | Health + LLM/embedding status |
+| GET | / (root) | API status with links to `/docs` and `/health` |
+| GET | /health | Health + LLM/embedding status |
 | GET | /dashboard/stats | Totals, distributions, trend, alerts (filters: date_from, date_to, department, district, category) |
 | GET | /dashboard/filters | Filter options |
 | GET | /dashboard/evaluation | Evaluation metrics (synthetic caveats) |
