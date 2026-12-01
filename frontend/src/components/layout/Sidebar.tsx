@@ -1,8 +1,9 @@
-import { BarChart3, Database, FileSearch, Lightbulb, Repeat, ShieldCheck, TrendingDown } from 'lucide-react'
+import { BarChart3, Database, FileSearch, Lightbulb, Repeat, Send, ShieldCheck, TrendingDown } from 'lucide-react'
 import { NavLink } from 'react-router-dom'
 
 const links = [
   { to: '/dashboard', label: 'Overview', icon: BarChart3 },
+  { to: '/dashboard/complaint-portal', label: 'Submit / Track Demo', icon: Send },
   { to: '/dashboard/grievances', label: 'Grievance Explorer', icon: FileSearch },
   { to: '/dashboard/root-cause', label: 'Root-Cause Intelligence', icon: ShieldCheck },
   { to: '/dashboard/repeat', label: 'Repeat Complaints', icon: Repeat },

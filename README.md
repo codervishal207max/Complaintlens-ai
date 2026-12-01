@@ -13,6 +13,7 @@ ComplaintLens AI helps public service teams find recurring complaint patterns, e
 - **Complaint analysis:** Review complaints, similar records, categories, urgency, and recurring clusters.
 - **Root-cause review:** Examine evidence-backed hypotheses and record whether a hypothesis is accepted, rejected, or needs revision.
 - **Preventive actions:** Record proposed interventions and monitor complaint recurrence over time.
+- **Demo submission and tracking:** Register a fictional complaint, receive an opaque tracking ID, and check its status in the app. It is not sent to a government office.
 - **CSV processing:** Upload de-identified records and run the analytics.
 
 ## How it works
@@ -118,6 +119,7 @@ npm run build
 - Complaint and repeat metrics reflect only the records currently loaded.
 - Root-cause suggestions are hypotheses; human review is required.
 - Reviewer identities are not verified because the prototype has no authentication.
+- Demo submissions are not connected to a government grievance system. New demo records start as Open; this prototype has no official status-update workflow, and replacing the dataset may remove their tracking records.
 - PII redaction is best-effort. Uploads must already be de-identified.
 - Searching a location does not fetch complaint data, and map detail depends on available boundaries and matching area names.
 - Before/after intervention comparisons show association, not proof of causation.

@@ -28,6 +28,14 @@ def similar(body: SimilarQuery, db: Session = Depends(get_db)):
     return svc.similar_to_text(db, body.text, body.k, body.threshold)
 
 
+@router.get("/{ref_id}/status")
+def track_status(ref_id: str, db: Session = Depends(get_db)):
+    out = svc.track_status(db, ref_id)
+    if not out:
+        raise HTTPException(404, "Complaint not found")
+    return out
+
+
 @router.get("/{ref_id}")
 def detail(ref_id: str, db: Session = Depends(get_db)):
     out = svc.get_detail(db, ref_id)

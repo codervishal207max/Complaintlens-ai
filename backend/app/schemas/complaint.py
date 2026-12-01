@@ -14,6 +14,7 @@ class ComplaintCreate(BaseModel):
     district: str = Field(min_length=2, max_length=60)
     ward: str = Field(min_length=1, max_length=60)  # aggregated location only
     complaint_date: date = Field(default_factory=date.today)
+    is_synthetic: bool = False
 
     @field_validator("category")
     @classmethod

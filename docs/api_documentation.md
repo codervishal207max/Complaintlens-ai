@@ -8,6 +8,7 @@
 | GET | /dashboard/evaluation | Evaluation metrics (synthetic caveats) |
 | GET/POST | /complaints | List (pagination, search, filters) / create with prediction + similar |
 | GET | /complaints/{ref_id} | Detail + similar complaints |
+| GET | /complaints/{ref_id}/status | Minimal status lookup for a demo tracking ID |
 | PATCH | /complaints/{ref_id}/category | Officer correction |
 | POST | /complaints/similar | Semantic search by text |
 | GET | /clusters, /clusters/{id} | Clusters; detail with evidence, root cause, recommendation |
@@ -30,3 +31,4 @@ Review feedback stores a snapshot of the hypothesis and redacts common PII patte
 the evaluation endpoint reports each cluster's latest review, so re-reviewing a cluster does not inflate the denominator.
 This prototype has no authentication, so reviewer identity is not verified and feedback must not be treated as official sign-off.
 CSV text also receives best-effort regex redaction for common PII patterns; upload only de-identified data and manually verify redaction.
+Demo submissions receive opaque tracking IDs and are stored only in this application's database; there is no government-system integration. The status endpoint returns the current stored status only, and the public prototype has no authentication or official status-update workflow. Do not submit real personal data.

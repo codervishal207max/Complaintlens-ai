@@ -26,8 +26,8 @@ function getAnswer(question: string): Omit<Message, 'id' | 'from'> {
   }
   if (/(new complaint|add complaint|create complaint|submit complaint|complaint kaise|शिकायत|complaint enter)/i.test(q)) {
     return {
-      text: 'Open Grievance Explorer and select New complaint. Enter the complaint description, district, ward/area, and date. The category is optional—the system can suggest one. Avoid names, phone numbers, and exact addresses.',
-      action: { label: 'Open Grievance Explorer', to: '/dashboard/grievances' },
+      text: 'Open Submit / Track Demo. Enter a fictional complaint and its state, district, ward/area, and date; the app will generate a tracking ID. This is only recorded in ComplaintLens AI, not sent to government. Do not enter names, phone numbers, or exact addresses.',
+      action: { label: 'Submit / Track Demo', to: '/dashboard/complaint-portal' },
     }
   }
   if (/(map|area|location|hotspot|ward|जगह|नक्शा)/i.test(q)) {

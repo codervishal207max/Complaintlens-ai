@@ -1,3 +1,5 @@
+from uuid import uuid4
+
 import numpy as np
 import pandas as pd
 from sqlalchemy import func, or_, select
@@ -64,6 +66,24 @@ def get_detail(db: Session, ref_id: str) -> dict | None:
     return out
 
 
+def track_status(db: Session, ref_id: str) -> dict | None:
+    row = db.execute(_base_query().where(Complaint.ref_id == ref_id)).first()
+    if not row:
+        return None
+    c, category, _ = row
+    return {
+        "tracking_id": c.ref_id,
+        "status": c.status,
+        "submitted_on": c.complaint_date.isoformat(),
+        "state": c.state,
+        "district": c.district,
+        "area": c.ward,
+        "category": category,
+        "resolution_date": c.resolution_date.isoformat() if c.resolution_date else None,
+        "resolution_action": c.resolution_action or None,
+    }
+
+
 def similar_to_existing(db: Session, ref_id: str, k: int = 8, threshold: float | None = None) -> list[dict]:
     idx = an.ensure_ready(db)
     if ref_id not in idx.ids:
@@ -95,16 +115,16 @@ def create(db: Session, data: dict) -> dict:
     dept_name = data.get("department") or (CATEGORY_TO_DEPARTMENT.get(cat_code) if cat_code else None)
     cat = get_category(db, cat_code, dept_name) if cat_code else None
     dept = get_department(db, dept_name) if dept_name else None
-    nxt = (db.scalar(select(func.max(Complaint.id))) or 0) + 1
     ward_n = db.scalar(select(func.count(Complaint.id)).where(
         Complaint.ward == data["ward"], Complaint.district == data["district"],
         Complaint.category_id == (cat.id if cat else None))) or 0
-    c = Complaint(ref_id=f"NEW-{nxt:06d}", description=text, language=detect_language(text),
+    c = Complaint(ref_id=f"CL-{uuid4().hex.upper()}", description=text, language=detect_language(text),
                   department_id=dept.id if dept else None, category_id=cat.id if cat else None,
                   state=data.get("state") or "", district=data["district"], ward=data["ward"],
                   complaint_date=data["complaint_date"],
                   status="Open", predicted_category=pred["category"], predicted_confidence=pred["confidence"],
-                  urgency=predict_urgency(text, ward_n)["level"])
+                  urgency=predict_urgency(text, ward_n)["level"],
+                  is_synthetic=data.get("is_synthetic", False))
     db.add(c)
     db.commit()
     similar = []

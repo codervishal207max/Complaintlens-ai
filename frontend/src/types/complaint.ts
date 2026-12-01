@@ -38,3 +38,14 @@ export interface IntakeResult {
   similar: SimilarComplaint[]
   disclaimer: string
 }
+export interface ComplaintTrackingStatus {
+  tracking_id: string
+  status: Complaint['status']
+  submitted_on: string
+  state: string
+  district: string
+  area: string
+  category: string | null
+  resolution_date: string | null
+  resolution_action: string | null
+}

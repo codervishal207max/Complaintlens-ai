@@ -55,10 +55,18 @@ def test_complaints_pagination_and_validation(client):
 
 def test_create_complaint_predicts_and_finds_similar(client):
     r = client.post("/api/v1/complaints", json={"description": "Paani nahi aa raha hai", "district": "Bhopal",
-                                                "ward": "Ward 3"})
+                                                "ward": "Ward 3", "is_synthetic": True})
     assert r.status_code == 201
     b = r.json()
     assert b["prediction"]["category"] == "water_supply" and "disclaimer" in b
+    tracking_id = b["complaint"]["ref_id"]
+    assert tracking_id.startswith("CL-") and len(tracking_id) == 35
+    assert b["complaint"]["is_synthetic"] is True
+    tracking = client.get(f"/api/v1/complaints/{tracking_id}/status")
+    assert tracking.status_code == 200
+    assert tracking.json()["status"] == "Open"
+    assert "description" not in tracking.json()
+    assert client.get("/api/v1/complaints/NOPE/status").status_code == 404
     assert client.post("/api/v1/complaints", json={"description": "x", "district": "B", "ward": "1"}).status_code == 422
 
 

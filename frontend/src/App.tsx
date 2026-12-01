@@ -2,6 +2,7 @@ import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import { ToastProvider } from './components/common/Toast'
 import AppLayout from './components/layout/AppLayout'
 import Dashboard from './pages/Dashboard'
+import ComplaintPortal from './pages/ComplaintPortal'
 import DatasetUpload from './pages/DatasetUpload'
 import GrievanceExplorer from './pages/GrievanceExplorer'
 import InterventionTracker from './pages/InterventionTracker'
@@ -18,6 +19,7 @@ export default function App() {
           <Route path="/" element={<IntroPage />} />
           <Route path="/dashboard" element={<AppLayout />}>
             <Route index element={<Dashboard />} />
+            <Route path="complaint-portal" element={<ComplaintPortal />} />
             <Route path="grievances" element={<GrievanceExplorer />} />
             <Route path="root-cause" element={<RootCauseIntelligence />} />
             <Route path="repeat" element={<RepeatComplaintAnalysis />} />

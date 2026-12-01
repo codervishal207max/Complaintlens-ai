@@ -1,6 +1,7 @@
-import { AlertTriangle, CheckCircle2, Clock, FileText, FolderOpen, RotateCcw, Siren } from 'lucide-react'
+import { AlertTriangle, CheckCircle2, Clock, FileText, FolderOpen, RotateCcw, Send, Siren } from 'lucide-react'
 import { Suspense, lazy, useState } from 'react'
 import { Link } from 'react-router-dom'
+import Button from '../components/common/Button'
 import EmptyState, { ErrorState } from '../components/common/EmptyState'
 import Loader from '../components/common/Loader'
 import ComplaintTrendChart from '../components/dashboard/ComplaintTrendChart'
@@ -21,7 +22,8 @@ export default function Dashboard() {
   const t = data?.totals
   return (
     <>
-      <PageHeader title="Executive Overview" subtitle={`Live figures computed from the database${data?.as_of ? ` (data up to ${data.as_of})` : ''}.`} />
+      <PageHeader title="Executive Overview" subtitle={`Live figures computed from the database${data?.as_of ? ` (data up to ${data.as_of})` : ''}.`}
+        actions={<Link to="/dashboard/complaint-portal"><Button><Send size={15} /> Submit / track demo</Button></Link>} />
       <ComplaintFilters value={f} onChange={setF} options={opts} />
       {loading && <Loader />}
       {error && <ErrorState message={error} onRetry={reload} />}
