@@ -16,6 +16,7 @@ class Settings(BaseSettings):
     llm_provider: str = "gemini"
     gemini_api_key: str = ""
     gemini_model: str = "gemini-2.0-flash"
+    firebase_service_account_json: str = ""
     llm_timeout_seconds: float = 20.0
     llm_max_retries: int = 3
     similarity_threshold: float = 0.55

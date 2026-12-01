@@ -54,6 +54,16 @@ Open `http://localhost:5173`. The introduction is at `/` and the dashboard is at
 
 The frontend uses `http://localhost:8000` by default. Set `VITE_API_URL` in `frontend/.env` to use a different API URL. Alternatively, `docker compose up --build` starts the database and backend; run the frontend separately.
 
+## Authentication setup
+
+The dashboard uses Firebase Authentication for email/password sign-up and Google sign-in. In Firebase Console, create a project, enable **Email/Password** and **Google** sign-in providers, and add your Vercel domain (plus `localhost` for local development) to authorized domains.
+
+- Set `FIREBASE_SERVICE_ACCOUNT_JSON` on the backend (Render) to the Firebase service-account JSON. Keep it secret; never place it in frontend configuration or commit it.
+- Set `VITE_FIREBASE_API_KEY`, `VITE_FIREBASE_AUTH_DOMAIN`, `VITE_FIREBASE_PROJECT_ID`, and `VITE_FIREBASE_APP_ID` in Vercel or `frontend/.env` using the Firebase web-app config.
+- Email/password accounts must verify their email before using the dashboard.
+
+Self-signup is enabled, but all signed-in users share the same demo workspace. Authentication does not create per-user data isolation or verify government/department roles. Use synthetic data only.
+
 ## Uploading data
 
 Use the **Dataset & Processing** page to load the demo or upload a CSV. Required columns:
@@ -98,9 +108,10 @@ Optional backend settings can be provided in `backend/.env`:
 | `CORS_ORIGINS` | Allowed frontend origins. |
 | `EMBEDDING_BACKEND` | Select `auto`, `sentence-transformers`, or `tfidf`. |
 | `GEMINI_API_KEY` | Optional key for AI-generated explanations. |
+| `FIREBASE_SERVICE_ACCOUNT_JSON` | Required for authenticated API requests; secret service-account JSON. |
 | `GEO_DIR` | Location of geographic boundary files. |
 
-Keep API keys on the backend; do not put them in frontend configuration.
+Keep service-account credentials and API secrets on the backend; the frontend only receives the Firebase web-app config.
 
 ## Tests and build
 
@@ -118,7 +129,7 @@ npm run build
 - Demo data is synthetic, so its results do not establish real-world model accuracy.
 - Complaint and repeat metrics reflect only the records currently loaded.
 - Root-cause suggestions are hypotheses; human review is required.
-- Reviewer identities are not verified because the prototype has no authentication.
+- Firebase verifies user accounts, but doesn't establish a user's government/department role. Sign-ups are open, accounts share demo data, and there is no per-user data isolation.
 - Demo submissions are not connected to a government grievance system. New demo records start as Open; this prototype has no official status-update workflow, and replacing the dataset may remove their tracking records.
 - PII redaction is best-effort. Uploads must already be de-identified.
 - Searching a location does not fetch complaint data, and map detail depends on available boundaries and matching area names.

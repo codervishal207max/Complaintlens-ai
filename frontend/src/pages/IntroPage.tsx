@@ -23,7 +23,7 @@ export default function IntroPage() {
             <p className="text-[10px] uppercase tracking-[0.2em] text-slate-500">Public Grievance Intelligence</p>
           </div>
         </div>
-        <Link to="/dashboard"><Button variant="secondary">Open Dashboard</Button></Link>
+        <Link to="/login"><Button variant="secondary">Sign in</Button></Link>
       </nav>
 
       <section className="relative mx-auto grid max-w-7xl items-center gap-10 px-5 pb-14 pt-10 md:px-8 lg:grid-cols-[1.1fr_.9fr] lg:pt-16">

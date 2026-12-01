@@ -25,10 +25,10 @@
 | POST | /uploads/process | Run the analytics pipeline |
 | POST | /uploads/load-demo | Load synthetic demo data |
 | GET | /geo/india, /geo/states, /geo/districts/{id}, /geo/wards/{id}, /geo/complaint-stats, /geo/hotspots, /geo/area/{id}/analysis | Hotspot map - see docs/geo_data.md |
-Errors: 400/413/415/422 validation, 404 not found, 500 generic (details only in server logs).
+All `/api/v1/*` endpoints require a valid Firebase ID token in `Authorization: Bearer <token>`; email/password users must verify their email. `/health` is public. Errors: 400/413/415/422 validation, 401 missing/invalid token, 403 unverified email, 404 not found, 500 generic (details only in server logs).
 
 Review feedback stores a snapshot of the hypothesis and redacts common PII patterns in notes. Reviews are append-only;
 the evaluation endpoint reports each cluster's latest review, so re-reviewing a cluster does not inflate the denominator.
-This prototype has no authentication, so reviewer identity is not verified and feedback must not be treated as official sign-off.
+Firebase verifies account authentication and email, but does not verify a reviewer's government or departmental authority. The dashboard is open to verified sign-ups and all accounts share the same demo data; feedback must not be treated as official sign-off.
 CSV text also receives best-effort regex redaction for common PII patterns; upload only de-identified data and manually verify redaction.
-Demo submissions receive opaque tracking IDs and are stored only in this application's database; there is no government-system integration. The status endpoint returns the current stored status only, and the public prototype has no authentication or official status-update workflow. Do not submit real personal data.
+Demo submissions receive opaque tracking IDs and are stored only in this application's database; there is no government-system integration or official status-update workflow. The status endpoint returns the current stored status only. Do not submit real personal data.

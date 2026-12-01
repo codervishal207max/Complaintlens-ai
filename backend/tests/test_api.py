@@ -22,20 +22,66 @@ with open(os.path.join(_geo, "india_districts.geojson"), "w") as _f:
 os.environ["GEO_DIR"] = _geo
 
 from fastapi.testclient import TestClient  # noqa: E402
+from firebase_admin import auth, exceptions  # noqa: E402
 
 from app.main import app  # noqa: E402
+from app.core import firebase_auth  # noqa: E402
+from app.core.firebase_auth import require_current_user  # noqa: E402
 
 
 @pytest.fixture(scope="module")
 def client():
+    app.dependency_overrides[require_current_user] = lambda: {
+        "uid": "test-user", "email": "test@example.com", "email_verified": True,
+    }
     with TestClient(app) as c:
         r = c.post("/api/v1/uploads/load-demo")
         assert r.status_code == 200, r.text
         yield c
+    app.dependency_overrides.pop(require_current_user, None)
 
 
 def test_health(client):
     assert client.get("/health").json()["status"] == "ok"
+
+
+def test_api_requires_authentication(client):
+    test_user = app.dependency_overrides.pop(require_current_user)
+    try:
+        response = client.get("/api/v1/dashboard/stats")
+        assert response.status_code == 401
+    finally:
+        app.dependency_overrides[require_current_user] = test_user
+
+
+def test_invalid_firebase_token_is_rejected(client, monkeypatch):
+    test_user = app.dependency_overrides.pop(require_current_user)
+
+    def reject_token(*args, **kwargs):
+        raise exceptions.InvalidArgumentError("Invalid token")
+
+    monkeypatch.setattr(firebase_auth, "_firebase_app", lambda: object())
+    monkeypatch.setattr(auth, "verify_id_token", reject_token)
+    try:
+        response = client.get("/api/v1/dashboard/stats", headers={"Authorization": "Bearer invalid"})
+        assert response.status_code == 401
+    finally:
+        app.dependency_overrides[require_current_user] = test_user
+
+
+def test_firebase_certificate_fetch_error_is_service_unavailable(client, monkeypatch):
+    test_user = app.dependency_overrides.pop(require_current_user)
+
+    def fail_to_fetch_certificates(*args, **kwargs):
+        raise auth.CertificateFetchError("Certificate service unavailable", Exception("network failure"))
+
+    monkeypatch.setattr(firebase_auth, "_firebase_app", lambda: object())
+    monkeypatch.setattr(auth, "verify_id_token", fail_to_fetch_certificates)
+    try:
+        response = client.get("/api/v1/dashboard/stats", headers={"Authorization": "Bearer token"})
+        assert response.status_code == 503
+    finally:
+        app.dependency_overrides[require_current_user] = test_user
 
 
 def test_dashboard_numbers_are_computed(client):
