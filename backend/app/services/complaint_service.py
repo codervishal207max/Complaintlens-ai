@@ -1,6 +1,5 @@
 from uuid import uuid4
 
-import numpy as np
 import pandas as pd
 from sqlalchemy import func, or_, select
 from sqlalchemy.orm import Session
@@ -8,9 +7,8 @@ from sqlalchemy.orm import Session
 from app.core.config import get_settings
 from app.ml.classification.complaint_classifier import CATEGORY_TO_DEPARTMENT, predict_urgency
 from app.ml.embeddings.similarity_search import DISCLAIMER, SimilarityIndex
-from app.ml.preprocessing.language_processor import detect_language
 from app.ml.preprocessing.text_cleaner import clean_text
-from app.models import Complaint, Department, ServiceCategory
+from app.models import Complaint, DemoSubmission, Department, ServiceCategory
 from app.repositories.complaint_repository import get_category, get_department
 from app.services import analytics_service as an
 
@@ -107,7 +105,7 @@ def _hydrate(db: Session, hits: list[dict]) -> list[dict]:
             for h in hits if h["id"] in by]
 
 
-def create(db: Session, data: dict) -> dict:
+def create_demo_submission(db: Session, owner_uid: str, data: dict) -> dict:
     text = clean_text(data["description"])
     clf = an.get_classifier(db)
     pred = clf.predict([text])[0] if clf.trained else {"category": None, "confidence": None, "department": None}
@@ -118,27 +116,32 @@ def create(db: Session, data: dict) -> dict:
     ward_n = db.scalar(select(func.count(Complaint.id)).where(
         Complaint.ward == data["ward"], Complaint.district == data["district"],
         Complaint.category_id == (cat.id if cat else None))) or 0
-    c = Complaint(ref_id=f"CL-{uuid4().hex.upper()}", description=text, language=detect_language(text),
-                  department_id=dept.id if dept else None, category_id=cat.id if cat else None,
-                  state=data.get("state") or "", district=data["district"], ward=data["ward"],
-                  complaint_date=data["complaint_date"],
-                  status="Open", predicted_category=pred["category"], predicted_confidence=pred["confidence"],
-                  urgency=predict_urgency(text, ward_n)["level"],
-                  is_synthetic=data.get("is_synthetic", False))
-    db.add(c)
+    tracking_id = f"CL-{uuid4().hex.upper()}"
+    submission = DemoSubmission(
+        tracking_id=tracking_id,
+        owner_uid=owner_uid,
+        category=cat.code if cat else None,
+        state=data.get("state") or "",
+        district=data["district"],
+        area=data["ward"],
+        complaint_date=data["complaint_date"],
+    )
+    db.add(submission)
     db.commit()
-    similar = []
-    idx = an.ensure_ready(db)
-    vec = an.embedder().encode([text])[0]
-    similar = _hydrate(db, idx.query(vec, 5, get_settings().similarity_threshold))
-    # incremental index update
-    idx.ids.append(c.ref_id)
-    idx.matrix = np.vstack([idx.matrix, vec]) if idx.matrix.size else vec.reshape(1, -1)
-    if an.embedder().persistent:
-        c.embedding = vec.astype(np.float32).tobytes()
-        db.commit()
-    return {"complaint": to_dict(c, cat.code if cat else None, dept.name if dept else None),
-            "prediction": pred, "urgency": predict_urgency(text, ward_n), "similar": similar,
+    similar = similar_to_text(db, text, 5, get_settings().similarity_threshold)
+    return {"complaint": {
+                "ref_id": tracking_id,
+                "status": submission.status,
+                "complaint_date": submission.complaint_date.isoformat(),
+                "state": submission.state,
+                "district": submission.district,
+                "ward": submission.area,
+                "category": submission.category,
+                "resolution_date": None,
+                "resolution_action": "",
+                "is_synthetic": True,
+            },
+            "prediction": pred, "urgency": predict_urgency(text, ward_n), "similar": similar["results"],
             "disclaimer": DISCLAIMER}
 
 

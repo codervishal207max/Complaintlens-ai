@@ -46,3 +46,11 @@ def require_current_user(
     if claims.get("email_verified") is not True:
         raise HTTPException(status_code=403, detail="Verify your email address before using ComplaintLens AI")
     return claims
+
+
+def require_admin_user(
+    current_user: Annotated[dict, Depends(require_current_user)],
+) -> dict:
+    if current_user.get("uid") not in get_settings().firebase_admin_uid_set:
+        raise HTTPException(status_code=403, detail="Administrator access is required for shared workspace changes")
+    return current_user

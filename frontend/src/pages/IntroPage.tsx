@@ -1,6 +1,7 @@
 import { ArrowRight, BarChart3, BrainCircuit, Database, MapPin, Search, ShieldCheck, Upload } from 'lucide-react'
-import { Link } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 import Button from '../components/common/Button'
+import ProfileId from '../components/layout/ProfileId'
 
 const flow = [
   { icon: Upload, step: '01', title: 'Upload complaints', text: 'Import a de-identified CSV or load the synthetic demo dataset.' },
@@ -10,6 +11,13 @@ const flow = [
 ]
 
 export default function IntroPage() {
+  const location = useLocation()
+  const requestedDestination = (location.state as { continueTo?: unknown } | null)?.continueTo
+  const dashboardPath = typeof requestedDestination === 'string'
+    && (requestedDestination === '/dashboard' || requestedDestination.startsWith('/dashboard/'))
+    ? requestedDestination
+    : '/dashboard'
+
   return (
     <main className="relative min-h-screen overflow-hidden">
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_78%_18%,rgba(55,200,183,.12),transparent_30rem)]" />
@@ -23,7 +31,10 @@ export default function IntroPage() {
             <p className="text-[10px] uppercase tracking-[0.2em] text-slate-500">Public Grievance Intelligence</p>
           </div>
         </div>
-        <Link to="/login"><Button variant="secondary">Sign in</Button></Link>
+        <div className="flex items-center gap-3">
+          <ProfileId />
+          <Link to={dashboardPath}><Button variant="secondary">Open dashboard</Button></Link>
+        </div>
       </nav>
 
       <section className="relative mx-auto grid max-w-7xl items-center gap-10 px-5 pb-14 pt-10 md:px-8 lg:grid-cols-[1.1fr_.9fr] lg:pt-16">
@@ -39,7 +50,7 @@ export default function IntroPage() {
             why issues recur and which interventions can prevent the next complaint.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link to="/dashboard"><Button className="px-5 py-3">Explore the dashboard <ArrowRight size={16} /></Button></Link>
+            <Link to={dashboardPath}><Button className="px-5 py-3">Explore the dashboard <ArrowRight size={16} /></Button></Link>
           </div>
           <div className="mt-8 grid max-w-xl grid-cols-3 gap-3">
             {[['Area-level', 'Hotspot analysis'], ['Pattern', 'Repeat detection'], ['Decision', 'AI assistance']].map(([title, text]) => (

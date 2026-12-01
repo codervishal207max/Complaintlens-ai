@@ -17,6 +17,7 @@ class Settings(BaseSettings):
     gemini_api_key: str = ""
     gemini_model: str = "gemini-2.0-flash"
     firebase_service_account_json: str = ""
+    firebase_admin_uids: str = ""
     llm_timeout_seconds: float = 20.0
     llm_max_retries: int = 3
     similarity_threshold: float = 0.55
@@ -30,6 +31,10 @@ class Settings(BaseSettings):
     @property
     def cors_list(self) -> list[str]:
         return [o.strip() for o in self.cors_origins.split(",") if o.strip()]
+
+    @property
+    def firebase_admin_uid_set(self) -> set[str]:
+        return {uid.strip() for uid in self.firebase_admin_uids.split(",") if uid.strip()}
 
     @property
     def sqlalchemy_url(self) -> str:

@@ -31,8 +31,20 @@ export interface Paginated<T> {
   page: number
   page_size: number
 }
+export interface DemoComplaint {
+  ref_id: string
+  status: Complaint['status']
+  complaint_date: string
+  state: string
+  district: string
+  ward: string
+  category: string | null
+  resolution_date: string | null
+  resolution_action: string
+  is_synthetic: true
+}
 export interface IntakeResult {
-  complaint: Complaint
+  complaint: DemoComplaint
   prediction: { category: string | null; confidence: number | null; department: string | null }
   urgency: { level: string; reasons: string[]; note: string }
   similar: SimilarComplaint[]

@@ -109,9 +109,13 @@ Optional backend settings can be provided in `backend/.env`:
 | `EMBEDDING_BACKEND` | Select `auto`, `sentence-transformers`, or `tfidf`. |
 | `GEMINI_API_KEY` | Optional key for AI-generated explanations. |
 | `FIREBASE_SERVICE_ACCOUNT_JSON` | Required for authenticated API requests; secret service-account JSON. |
+| `FIREBASE_ADMIN_UIDS` | Comma-separated Firebase UIDs allowed to upload, replace, and process shared demo data or record officer actions. Leave empty to deny shared-data mutations. |
 | `GEO_DIR` | Location of geographic boundary files. |
 
 Keep service-account credentials and API secrets on the backend; the frontend only receives the Firebase web-app config.
+To allow your account to manage the shared demo dataset, copy the full Profile ID shown in the app and add it to `FIREBASE_ADMIN_UIDS` in Render. This is a backend-only allowlist; do not put it in frontend variables.
+
+For local Docker Compose, set a unique, URL-safe `POSTGRES_PASSWORD` in an untracked project-root `.env` file before starting the stack. Compose intentionally fails if it is missing, and PostgreSQL is bound to localhost only. Use a managed database and private networking for deployment.
 
 ## Tests and build
 
@@ -129,8 +133,8 @@ npm run build
 - Demo data is synthetic, so its results do not establish real-world model accuracy.
 - Complaint and repeat metrics reflect only the records currently loaded.
 - Root-cause suggestions are hypotheses; human review is required.
-- Firebase verifies user accounts, but doesn't establish a user's government/department role. Sign-ups are open, accounts share demo data, and there is no per-user data isolation.
-- Demo submissions are not connected to a government grievance system. New demo records start as Open; this prototype has no official status-update workflow, and replacing the dataset may remove their tracking records.
+- Firebase verifies user accounts, but doesn't establish government/department affiliation. Sign-ups are open. Everyone can read the clearly labeled synthetic analytics; only UIDs listed in `FIREBASE_ADMIN_UIDS` can change shared datasets or record officer actions. Demo submissions are stored separately per Firebase UID, and their description text is not retained.
+- Demo submissions are not connected to a government grievance system. Their descriptions are used for classification but not retained; minimal tracking metadata is private to the submitting Firebase UID. New demo records start as Open and this prototype has no official status-update workflow.
 - PII redaction is best-effort. Uploads must already be de-identified.
 - Searching a location does not fetch complaint data, and map detail depends on available boundaries and matching area names.
 - Before/after intervention comparisons show association, not proof of causation.

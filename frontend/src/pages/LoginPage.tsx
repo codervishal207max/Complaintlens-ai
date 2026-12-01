@@ -8,9 +8,9 @@ import {
   signInWithPopup,
   signOut,
 } from 'firebase/auth'
-import { ArrowLeft, ShieldCheck } from 'lucide-react'
-import { useEffect, useState, type FormEvent } from 'react'
-import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom'
+import { ShieldCheck } from 'lucide-react'
+import { useState, type FormEvent } from 'react'
+import { Navigate, useLocation, useNavigate } from 'react-router-dom'
 import { useAuth } from '../auth/AuthProvider'
 import { getFirebaseAuth } from '../auth/firebase'
 import Button from '../components/common/Button'
@@ -60,13 +60,12 @@ export default function LoginPage() {
   const [error, setError] = useState('')
   const [notice, setNotice] = useState('')
   const from = (location.state as RedirectState | null)?.from
-  const returnTo = from ? `${from.pathname ?? '/dashboard'}${from.search ?? ''}${from.hash ?? ''}` : '/dashboard'
+  const requestedPath = from ? `${from.pathname ?? '/dashboard'}${from.search ?? ''}${from.hash ?? ''}` : '/dashboard'
+  const returnTo = requestedPath === '/dashboard' || requestedPath.startsWith('/dashboard/')
+    ? requestedPath
+    : '/dashboard'
 
-  useEffect(() => {
-    if (user?.emailVerified) navigate(returnTo, { replace: true })
-  }, [user, navigate, returnTo])
-
-  if (user?.emailVerified) return <Navigate to={returnTo} replace />
+  if (user?.emailVerified) return <Navigate to="/" replace state={{ continueTo: returnTo }} />
 
   const switchMode = (nextMode: Mode) => {
     setMode(nextMode)
@@ -167,12 +166,12 @@ export default function LoginPage() {
       <div className="relative grid w-full max-w-5xl overflow-hidden rounded-3xl border border-slate-800 bg-slate-900/80 shadow-2xl lg:grid-cols-[1fr_.9fr]">
         <section className="hidden flex-col justify-between border-r border-slate-800 p-10 lg:flex">
           <div>
-            <Link to="/" className="inline-flex items-center gap-3">
+            <div className="inline-flex items-center gap-3">
               <span className="grid h-11 w-11 place-items-center rounded-xl border border-teal-400/30 bg-teal-400/10">
                 <img src="/logo.svg" alt="" className="h-6 w-6" />
               </span>
               <span className="font-semibold">ComplaintLens <span className="text-teal-300">AI</span></span>
-            </Link>
+            </div>
             <div className="mt-20 max-w-md">
               <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-teal-300/20 bg-teal-300/10 px-3 py-1 text-xs text-teal-200">
                 <ShieldCheck size={14} /> Responsible grievance analytics
@@ -185,9 +184,6 @@ export default function LoginPage() {
         </section>
 
         <section className="p-6 sm:p-9 lg:p-10">
-          <Link to="/" className="mb-7 inline-flex items-center gap-2 text-sm text-slate-400 hover:text-white">
-            <ArrowLeft size={16} /> Back to introduction
-          </Link>
           <div className="mb-6 lg:hidden">
             <p className="font-semibold">ComplaintLens <span className="text-teal-300">AI</span></p>
             <p className="mt-1 text-sm text-slate-400">Responsible grievance analytics</p>

@@ -20,9 +20,9 @@ export default function App() {
       <BrowserRouter>
         <AuthProvider>
           <Routes>
-            <Route path="/" element={<IntroPage />} />
             <Route path="/login" element={<LoginPage />} />
             <Route element={<RequireAuth />}>
+              <Route path="/" element={<IntroPage />} />
               <Route path="/dashboard" element={<AppLayout />}>
                 <Route index element={<Dashboard />} />
                 <Route path="complaint-portal" element={<ComplaintPortal />} />

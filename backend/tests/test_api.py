@@ -8,6 +8,7 @@ _tmp = tempfile.mkdtemp()
 os.environ["DATABASE_URL"] = f"sqlite:///{_tmp}/test.db"
 os.environ["EMBEDDING_BACKEND"] = "tfidf"
 os.environ["GEMINI_API_KEY"] = ""
+os.environ["FIREBASE_ADMIN_UIDS"] = "test-user"
 
 # TEST-ONLY boundary fixtures (tiny squares) - the real app reads public GeoJSON from dataset/geo/.
 import json  # noqa: E402
@@ -84,6 +85,18 @@ def test_firebase_certificate_fetch_error_is_service_unavailable(client, monkeyp
         app.dependency_overrides[require_current_user] = test_user
 
 
+def test_regular_user_cannot_mutate_shared_workspace(client):
+    test_user = app.dependency_overrides[require_current_user]
+    app.dependency_overrides[require_current_user] = lambda: {
+        "uid": "regular-user", "email": "regular@example.com", "email_verified": True,
+    }
+    try:
+        response = client.post("/api/v1/uploads/process")
+        assert response.status_code == 403
+    finally:
+        app.dependency_overrides[require_current_user] = test_user
+
+
 def test_dashboard_numbers_are_computed(client):
     s = client.get("/api/v1/dashboard/stats").json()
     t = s["totals"]
@@ -100,6 +113,7 @@ def test_complaints_pagination_and_validation(client):
 
 
 def test_create_complaint_predicts_and_finds_similar(client):
+    total_before = client.get("/api/v1/dashboard/stats").json()["totals"]["total"]
     r = client.post("/api/v1/complaints", json={"description": "Paani nahi aa raha hai", "district": "Bhopal",
                                                 "ward": "Ward 3", "is_synthetic": True})
     assert r.status_code == 201
@@ -108,10 +122,22 @@ def test_create_complaint_predicts_and_finds_similar(client):
     tracking_id = b["complaint"]["ref_id"]
     assert tracking_id.startswith("CL-") and len(tracking_id) == 35
     assert b["complaint"]["is_synthetic"] is True
+    assert "description" not in b["complaint"]
     tracking = client.get(f"/api/v1/complaints/{tracking_id}/status")
     assert tracking.status_code == 200
     assert tracking.json()["status"] == "Open"
     assert "description" not in tracking.json()
+
+    test_user = app.dependency_overrides[require_current_user]
+    app.dependency_overrides[require_current_user] = lambda: {
+        "uid": "another-user", "email": "other@example.com", "email_verified": True,
+    }
+    try:
+        assert client.get(f"/api/v1/complaints/{tracking_id}/status").status_code == 404
+    finally:
+        app.dependency_overrides[require_current_user] = test_user
+
+    assert client.get("/api/v1/dashboard/stats").json()["totals"]["total"] == total_before
     assert client.get("/api/v1/complaints/NOPE/status").status_code == 404
     assert client.post("/api/v1/complaints", json={"description": "x", "district": "B", "ward": "1"}).status_code == 422
 

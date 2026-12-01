@@ -2,6 +2,7 @@ from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 
 from app.core.database import get_db
+from app.core.firebase_auth import require_admin_user
 from app.models import Intervention
 from app.repositories.intervention_repository import list_interventions
 from app.schemas.intervention import InterventionCreate, InterventionOut, StatusUpdate
@@ -11,7 +12,7 @@ router = APIRouter(prefix="/interventions", tags=["interventions"])
 
 
 @router.post("", response_model=InterventionOut, status_code=201)
-def create(body: InterventionCreate, db: Session = Depends(get_db)):
+def create(body: InterventionCreate, _admin: dict = Depends(require_admin_user), db: Session = Depends(get_db)):
     try:
         return svc.create(db, body.model_dump())
     except LookupError:
@@ -24,7 +25,8 @@ def list_all(cluster_id: str | None = None, db: Session = Depends(get_db)):
 
 
 @router.patch("/{iid}/status", response_model=InterventionOut)
-def update_status(iid: int, body: StatusUpdate, db: Session = Depends(get_db)):
+def update_status(iid: int, body: StatusUpdate, _admin: dict = Depends(require_admin_user),
+                  db: Session = Depends(get_db)):
     iv = db.get(Intervention, iid)
     if not iv:
         raise HTTPException(404, "Intervention not found")

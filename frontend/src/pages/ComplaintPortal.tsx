@@ -100,9 +100,10 @@ export default function ComplaintPortal() {
         <div className="rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm text-amber-950">
           <p className="flex items-start gap-2 font-semibold"><AlertTriangle className="mt-0.5 shrink-0" size={17} />Demo only—not sent to a government office</p>
           <p className="mt-1 text-xs leading-5">
-            This public prototype has no citizen login or official grievance-system connection. Use fictional examples only.
-            Do not enter names, phone numbers, exact addresses, or any real personal or sensitive details. The tracking status
-            reflects only the record stored in this app; new demo submissions start as Open and may not receive status updates.
+            This demo is not connected to a government grievance system. Use fictional examples only. Do not enter names,
+            phone numbers, exact addresses, or other personal or sensitive details. Your description is used for classification
+            but is not retained; tracking metadata is private to your signed-in account. New submissions start as Open and may
+            not receive status updates.
           </p>
         </div>
 
@@ -116,7 +117,7 @@ export default function ComplaintPortal() {
                 <p className="mt-1 break-all font-mono text-lg font-bold text-teal-950">{submission.complaint.ref_id}</p>
                 <p className="mt-2 text-sm text-teal-900">Current app status: <b>{submission.complaint.status}</b></p>
               </div>
-              <p className="text-xs text-slate-500">The ID works only while the record remains in the app database. Replacing the dataset may remove it.</p>
+              <p className="text-xs text-slate-500">This record is stored separately from shared analytics and only your signed-in account can track it.</p>
               <Button variant="secondary" onClick={() => { setSubmission(null); setForm(initialForm()); setAcknowledged(false); setTab('submit') }}>
                 Submit another demo example
               </Button>

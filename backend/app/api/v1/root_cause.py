@@ -3,6 +3,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.core.database import get_db
+from app.core.firebase_auth import require_admin_user
 from app.models import RootCauseReport
 from app.schemas.root_cause import RootCauseOut, RootCauseReviewCreate, RootCauseReviewOut
 from app.services import root_cause_review_service, root_cause_service
@@ -24,7 +25,7 @@ def get_report(cluster_id: str, db: Session = Depends(get_db)):
 
 
 @router.post("/{cluster_id}/analyze")
-def analyze(cluster_id: str, db: Session = Depends(get_db)):
+def analyze(cluster_id: str, _admin: dict = Depends(require_admin_user), db: Session = Depends(get_db)):
     """Generate an LLM explanation of the structured evidence (falls back to rule-based text)."""
     try:
         root_cause_service.analyze(db, cluster_id)
@@ -42,7 +43,8 @@ def get_review(cluster_id: str, db: Session = Depends(get_db)):
 
 
 @router.post("/{cluster_id}/review", response_model=RootCauseReviewOut, status_code=201)
-def submit_review(cluster_id: str, body: RootCauseReviewCreate, db: Session = Depends(get_db)):
+def submit_review(cluster_id: str, body: RootCauseReviewCreate, _admin: dict = Depends(require_admin_user),
+                  db: Session = Depends(get_db)):
     try:
         return root_cause_review_service.record(db, cluster_id, body.decision, body.note)
     except LookupError as exc:

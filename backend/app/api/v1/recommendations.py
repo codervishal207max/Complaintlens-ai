@@ -3,6 +3,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.core.database import get_db
+from app.core.firebase_auth import require_admin_user
 from app.ml.recommendations.action_generator import recommend
 from app.models import Cluster, Recommendation, RootCauseReport
 from app.services import recommendation_service
@@ -16,7 +17,7 @@ def list_recs(priority: str | None = Query(None, pattern="^(High|Medium|Low)$"),
 
 
 @router.post("/generate/{cluster_id}")
-def regenerate(cluster_id: str, db: Session = Depends(get_db)):
+def regenerate(cluster_id: str, _admin: dict = Depends(require_admin_user), db: Session = Depends(get_db)):
     c = db.get(Cluster, cluster_id)
     rc = db.scalar(select(RootCauseReport).where(RootCauseReport.cluster_id == cluster_id))
     if not c or not rc:

@@ -1,17 +1,21 @@
 services:
   db:
     image: postgres:16
-    environment: { POSTGRES_USER: complaintlens, POSTGRES_PASSWORD: complaintlens, POSTGRES_DB: complaintlens }
-    ports: ["5432:5432"]
+    environment:
+      POSTGRES_USER: complaintlens
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?Set a unique URL-safe POSTGRES_PASSWORD in the project-root .env}"
+      POSTGRES_DB: complaintlens
+    ports: ["127.0.0.1:5432:5432"]
     volumes: [pgdata:/var/lib/postgresql/data]
   backend:
     build: { context: ., dockerfile: backend/Dockerfile }
     environment:
-      DATABASE_URL: postgresql://complaintlens:complaintlens@db:5432/complaintlens
+      DATABASE_URL: "postgresql://complaintlens:${POSTGRES_PASSWORD:?Set a unique URL-safe POSTGRES_PASSWORD in the project-root .env}@db:5432/complaintlens"
       CORS_ORIGINS: http://localhost:5173
       EMBEDDING_BACKEND: auto
       GEMINI_API_KEY: ${GEMINI_API_KEY:-}
       FIREBASE_SERVICE_ACCOUNT_JSON: ${FIREBASE_SERVICE_ACCOUNT_JSON:-}
+      FIREBASE_ADMIN_UIDS: ${FIREBASE_ADMIN_UIDS:-}
     ports: ["8000:8000"]
     depends_on: [db]
 volumes:

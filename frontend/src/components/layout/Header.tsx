@@ -4,6 +4,7 @@ import { Link, NavLink } from 'react-router-dom'
 import { useAuth } from '../../auth/AuthProvider'
 import { getFirebaseAuth } from '../../auth/firebase'
 import { useToast } from '../common/Toast'
+import ProfileId from './ProfileId'
 
 export default function Header() {
   const { user } = useAuth()
@@ -21,6 +22,7 @@ export default function Header() {
       <div className="flex items-center justify-between gap-3">
         <span className="truncate text-slate-500">{user?.email}</span>
         <div className="flex shrink-0 items-center gap-2">
+        <ProfileId />
         <Link to="/" className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-slate-700 px-3 py-1.5 font-medium text-slate-300 transition hover:border-brand-600 hover:bg-brand-50 hover:text-brand-700">
           <ArrowLeft size={14} /> Back 
         </Link>
